@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/Topics-VLM_%C2%B7_Reasoning_%C2%B7_Agentic_Systems-0F172A?style=flat-square&labelColor=4F46E5" alt="Topics" />
   <img src="https://img.shields.io/badge/Stack-Python_%C2%B7_TypeScript_%C2%B7_Swift_6-0F172A?style=flat-square&labelColor=334155" alt="Stack" />
   <a href="https://framedrop.cc"><img src="https://img.shields.io/badge/Studio-FrameDrop-0F172A?style=flat-square&labelColor=D97706" alt="FrameDrop" /></a>
+  <a href="https://x.com/antares_ethan"><img src="https://img.shields.io/badge/X-@antares__ethan-0F172A?style=flat-square&labelColor=111827&logo=x&logoColor=white" alt="X @antares_ethan" /></a>
 </p>
 
 > **AI Researcher specializing in Large Language Models (LLMs) and Multimodal Algorithms**, with years of research and engineering across language reasoning, vision-language understanding, and generative modeling.  
