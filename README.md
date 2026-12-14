@@ -88,7 +88,7 @@ npx skills add antares-ethan/clickmend --skill clickmend
 
 | System | Domain | Overview |
 | :--- | :--- | :--- |
-| **[FrameDrop](https://framedrop.cc)** | Generative Visual Systems | Multi-device 5K/6K Apple ecosystem wallpaper studio with iPhone Depth Effect calibration and matched Day & Night editions. |
+| **[FrameDrop](https://framedrop.cc)** | Generative Visual Systems | 64+ multi-device 5K/6K Apple wallpaper editions across 17 collections — with native macOS `.heic` Day & Night dynamic wallpapers, an in-browser [Lock Screen Safe-Zone Lab](https://framedrop.cc/check/), and [iOS Shortcuts](https://framedrop.cc/shortcuts/) daily rotation. |
 | **[FrameDrop Studio](https://studio.framedrop.cc)** | Creative Automation | Automated device mockup pipeline and lossless 5-ratio print packager for designers and indie makers. |
 | **Native macOS AI Workbench** *(in research)* | Human–AI Systems | Local-first launcher, OCR clipboard, and multi-agent coding supervision surface written in Swift 6. |
 
