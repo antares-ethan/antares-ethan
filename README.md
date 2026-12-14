@@ -55,7 +55,7 @@ MIT-licensed, zero-extra-API-key tools built around **reproducible visual eviden
       <a href="https://github.com/antares-ethan/diffseed"><img src="https://raw.githubusercontent.com/antares-ethan/diffseed/main/docs/demo-en.gif" alt="DiffSeed counterexample shrinking demo" width="100%" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/antares-ethan/tweenprint"><strong>TweenPrint</strong></a> &nbsp;<code>Python</code> <code>CV</code> <code>CSS</code> · <a href="https://skills.sh/antares-ethan/tweenprint"><code>skills.sh</code></a><br />
+      <a href="https://github.com/antares-ethan/tweenprint"><strong>TweenPrint</strong></a> &nbsp;<code>Python</code> <code>CV</code> <code>CSS</code> · <a href="https://antares-ethan.github.io/tweenprint/"><strong>Live Demo</strong></a> · <a href="https://skills.sh/antares-ethan/tweenprint"><code>skills.sh</code></a><br />
       <sub>Measure UI motion from a local screen recording and reconstruct editable CSS keyframes with a scrubbable side-by-side replay.</sub><br /><br />
       <a href="https://github.com/antares-ethan/tweenprint"><img src="https://raw.githubusercontent.com/antares-ethan/tweenprint/main/docs/demo-en.gif" alt="TweenPrint motion reconstruction demo" width="100%" /></a>
     </td>
@@ -67,7 +67,7 @@ MIT-licensed, zero-extra-API-key tools built around **reproducible visual eviden
       <a href="https://github.com/antares-ethan/clickmend"><img src="https://raw.githubusercontent.com/antares-ethan/clickmend/main/docs/clickmend-en.gif" alt="ClickMend multimodal tutorial grounding demo" width="100%" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/antares-ethan/pullplug"><strong>Pullplug</strong></a> &nbsp;<code>TypeScript</code> <code>Playwright</code> <code>CLI</code><br />
+      <a href="https://github.com/antares-ethan/pullplug"><strong>Pullplug</strong></a> &nbsp;<code>TypeScript</code> <code>Playwright</code> · <a href="https://antares-ethan.github.io/pullplug/"><strong>Live Demo</strong></a><br />
       <sub>Cut off one external origin at a time in local Chromium and inspect visual and interactive regressions side by side.</sub><br /><br />
       <a href="https://github.com/antares-ethan/pullplug"><img src="https://raw.githubusercontent.com/antares-ethan/pullplug/main/docs/demo.gif" alt="Pullplug dependency fault-injection demo" width="100%" /></a>
     </td>
