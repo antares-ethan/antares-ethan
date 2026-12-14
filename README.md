@@ -50,7 +50,7 @@ MIT-licensed, zero-extra-API-key tools built around **reproducible visual eviden
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/antares-ethan/diffseed"><strong>DiffSeed</strong></a> &nbsp;<code>Python</code> <code>JS/TS</code> · <a href="https://skills.sh/antares-ethan/diffseed"><code>skills.sh</code></a><br />
+      <a href="https://github.com/antares-ethan/diffseed"><strong>DiffSeed</strong></a> &nbsp;<code>Python</code> <code>JS/TS</code> · <a href="https://antares-ethan.github.io/diffseed/"><strong>Live Demo</strong></a> · <a href="https://skills.sh/antares-ethan/diffseed"><code>skills.sh</code></a><br />
       <sub>Compare a function before and after an LLM refactor, shrink a reproducible counterexample, and export a standalone regression test.</sub><br /><br />
       <a href="https://github.com/antares-ethan/diffseed"><img src="https://raw.githubusercontent.com/antares-ethan/diffseed/main/docs/demo-en.gif" alt="DiffSeed counterexample shrinking demo" width="100%" /></a>
     </td>
