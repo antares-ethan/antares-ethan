@@ -57,6 +57,16 @@ MIT-licensed, local-first tools built around **reproducible visual evidence** �
 
 <table>
   <tr>
+    <td width="50%" valign="middle">
+      <a href="https://github.com/antares-ethan/whichbyte"><strong>WhichByte</strong></a> &nbsp; <a href="https://github.com/antares-ethan/whichbyte/releases/tag/v0.1.0"><sub>v0.1.0</sub></a><br /><br />
+      Find numeric fields in binary files by example. Test a new file, then export a Python or JavaScript reader.<br /><br />
+      <a href="https://antares-ethan.github.io/whichbyte/"><strong>Which bytes store a PNG’s width? →</strong></a>
+    </td>
+    <td width="50%" valign="middle">
+      <img src="https://raw.githubusercontent.com/antares-ethan/whichbyte/v0.1.0/assets/whichbyte.gif" alt="Two square PNGs match at two offsets. A rectangle reveals which offset reads width and which reads height." width="100%" />
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/antares-ethan/diffseed"><strong>DiffSeed</strong></a><br />
       <a href="https://antares-ethan.github.io/diffseed/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="DiffSeed Live Demo" /></a>
