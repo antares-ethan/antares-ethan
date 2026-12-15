@@ -34,13 +34,13 @@
 <a href="https://github.com/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/Decision-GRPO_Core-4F46E5?style=flat-square" alt="GRPO Core" /></a>
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-1E293B?style=flat-square" alt="MIT License" /></a>
 
-Dual-track open-source research codebase for **Generative Model Efficiency (`generative/`)** and **RL Post-Training (`decision/`)**, runnable out of the box on Apple Silicon MPS and ready for CUDA A100/H100 ablations. Flagship v0.1 **`DivMerge`** pairs batched saliency × cosine-diversity (MMR) anchor selection with weighted residual token merging — delivering **3.01× E2E speedup (`3.81×` prefill, −75% KV cache)** at **0.9998 pooled / 0.9972 query-attention cosine fidelity** (`N=1024`, Apple M5 MPS) alongside a drop-in HuggingFace VLM hook and verified **GRPO** critic-free policy optimization core.
+Dual-track open-source research codebase for **Generative Model Efficiency (`generative/`)** and **RL Post-Training (`decision/`)**, portable across **PyTorch CUDA, MPS, and CPU** with declarative YAML ablations. Flagship v0.1 **`DivMerge`** pairs batched saliency × cosine-diversity (MMR) anchor selection with weighted residual token merging — delivering **3.01× E2E speedup (`3.81×` prefill, −75% KV cache)** at **0.9998 pooled / 0.9972 query-attention cosine fidelity** (`N=1024`, PyTorch MPS) alongside a drop-in HuggingFace VLM hook and verified **GRPO** critic-free policy optimization core.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/antares-ethan/antares-lab"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/pareto_frontier.png" alt="Antares Lab DivMerge Speedup-Fidelity Pareto Frontier" width="100%" /></a><br />
-      <sub><strong>Speedup–Fidelity Pareto (N=1024, Apple M5 MPS):</strong> 3.01× E2E speedup at 75% pruning with 3.1× lower query error vs. AttentionSaliency.</sub>
+      <sub><strong>Speedup–Fidelity Pareto (N=1024, PyTorch MPS):</strong> 3.01× E2E speedup at 75% pruning with 3.1× lower query error vs. AttentionSaliency.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/antares-ethan/antares-lab"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/token_retention_map.png" alt="Antares Lab 2D Spatial Patch Retention and Residual Merge Map" width="100%" /></a><br />
