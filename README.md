@@ -5,6 +5,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://github.com/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/Research_Lab-antares--lab-0F172A?style=flat-square&labelColor=2563EB&logo=pytorch&logoColor=white" alt="Antares Lab" /></a>
   <a href="https://github.com/vercel-labs/skills/pull/3109"><img src="https://img.shields.io/badge/Upstream-vercel--labs%2Fskills-0F172A?style=flat-square&labelColor=0284C7&logo=vercel&logoColor=white" alt="Upstream contributor to vercel-labs/skills" /></a>
   <a href="https://skills.sh/antares-ethan/diffseed"><img src="https://img.shields.io/badge/Skills-skills.sh_(3_live)-0F172A?style=flat-square&labelColor=4F46E5" alt="skills.sh" /></a>
   <a href="https://www.agensi.io/creators/ethan-pu"><img src="https://img.shields.io/badge/Agensi-Creator-0F172A?style=flat-square&labelColor=059669" alt="Agensi Creator" /></a>
@@ -12,8 +13,8 @@
   <a href="https://x.com/antares_ethan"><img src="https://img.shields.io/badge/X-@antares__ethan-0F172A?style=flat-square&labelColor=111827&logo=x&logoColor=white" alt="X @antares_ethan" /></a>
 </p>
 
-> **AI Researcher specializing in Large Language Models (LLMs) and Multimodal Algorithms**, with years of research and engineering across reasoning, vision-language understanding, and generative modeling.  
-> On GitHub, I publish **local-first open-source artifacts & composable Agent Skills** that turn foundation models into inspectable, evidence-driven workflows — zero extra API keys, zero black-box guesswork.
+> **AI Researcher specializing in Large Language Models (LLMs) and Multimodal Algorithms**, with years of research and engineering across reasoning, vision-language understanding, model optimization, and generative modeling.  
+> On GitHub, I publish **reproducible PyTorch optimization research (`antares-lab`)**, **local-first open-source artifacts**, and **composable Agent Skills** — evidence-driven, inspectable, and runnable without extra API keys.
 
 <br />
 
@@ -22,6 +23,31 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
   <img alt="Research System Architecture — Foundation Models paired with Deterministic Local Verification" src="./assets/architecture-dark.svg" width="100%" />
 </picture>
+
+<br />
+
+### Model Optimization Research Lab
+
+<a href="https://github.com/antares-ethan/antares-lab"><strong>Antares Lab</strong></a> &nbsp;
+<a href="https://github.com/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/PyTorch-CUDA_%7C_MPS_%7C_CPU-2563EB?style=flat-square" alt="PyTorch CUDA MPS CPU" /></a>
+<a href="https://github.com/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/DivMerge-3.01%C3%97_E2E_%C2%B7_%E2%88%9275%25_KV-0284C7?style=flat-square" alt="DivMerge 3.01x E2E" /></a>
+<a href="https://github.com/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/Decision-GRPO_Core-4F46E5?style=flat-square" alt="GRPO Core" /></a>
+<a href="https://github.com/antares-ethan/antares-lab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-1E293B?style=flat-square" alt="MIT License" /></a>
+
+Dual-track open-source research codebase for **Generative Model Efficiency (`generative/`)** and **RL Post-Training (`decision/`)**, runnable out of the box on Apple Silicon MPS and ready for CUDA A100/H100 ablations. Flagship v0.1 **`DivMerge`** pairs batched saliency × cosine-diversity (MMR) anchor selection with weighted residual token merging — delivering **3.01× E2E speedup (`3.81×` prefill, −75% KV cache)** at **0.9998 pooled / 0.9972 query-attention cosine fidelity** (`N=1024`, Apple M5 MPS) alongside a drop-in HuggingFace VLM hook and verified **GRPO** critic-free policy optimization core.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/antares-ethan/antares-lab"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/pareto_frontier.png" alt="Antares Lab DivMerge Speedup-Fidelity Pareto Frontier" width="100%" /></a><br />
+      <sub><strong>Speedup–Fidelity Pareto (N=1024, Apple M5 MPS):</strong> 3.01× E2E speedup at 75% pruning with 3.1× lower query error vs. AttentionSaliency.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/antares-ethan/antares-lab"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/token_retention_map.png" alt="Antares Lab 2D Spatial Patch Retention and Residual Merge Map" width="100%" /></a><br />
+      <sub><strong>2D Spatial Retention &amp; Residual Merge (24×24, 50%):</strong> 100% foreground recall while folding pruned background mass into high-mass anchors.</sub>
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -97,7 +123,7 @@ npx --yes https://github.com/antares-ethan/pullplug/releases/download/v0.1.0/pul
     <td width="50%" valign="top">
       <strong>Upstream Contributions</strong><br /><br />
       • <a href="https://github.com/vercel-labs/skills/pull/3109"><strong>vercel-labs/skills#3109</strong></a> <code>Merged</code> — Fixed telemetry opt-out leaking GitHub visibility lookups during <code>skills.sh</code> pack installs (TypeScript).<br /><br />
-      • Active contributor across open Agent Skills, local CLI tooling, and multi-agent developer environments.
+      • Active contributor across open AI/LLM tooling, Agent Skills, and multi-agent developer environments.
     </td>
     <td width="50%" valign="top">
       <strong>Applied Generative Products</strong><br /><br />
