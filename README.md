@@ -106,6 +106,16 @@ MIT-licensed, local-first tools built around **reproducible visual evidence** â€
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="middle">
+      <a href="https://github.com/antares-ethan/patchtidy"><strong>PatchTidy</strong></a> &nbsp; <a href="https://github.com/antares-ethan/patchtidy/releases/tag/v0.1.0"><sub>v0.1.0</sub></a><br /><br />
+      Two tests pass locally. One fails on the staged change. This Agent Skill checks the patch you intend to ship and verifies small fixes when asked.<br /><br />
+      <a href="https://antares-ethan.github.io/patchtidy/"><strong>Find the extra day â†’</strong></a> &nbsp; <a href="https://github.com/antares-ethan/patchtidy/blob/v0.1.0/EXAMPLES.md"><sub>Worked examples</sub></a>
+    </td>
+    <td width="50%" valign="middle">
+      <a href="https://antares-ethan.github.io/patchtidy/"><img src="https://raw.githubusercontent.com/antares-ethan/patchtidy/v0.1.0/docs/patchtidy.gif" alt="PatchTidy compares three snapshots. Only the staged change includes the end day." width="100%" /></a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/antares-ethan/turndrill"><strong>TurnDrill</strong></a><br />
       <a href="https://antares-ethan.github.io/turndrill/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="TurnDrill Live Demo" /></a>
@@ -126,6 +136,7 @@ MIT-licensed, local-first tools built around **reproducible visual evidence** â€
 npx skills add antares-ethan/diffseed --skill diffseed
 npx skills add antares-ethan/tweenprint --skill tweenprint
 npx skills add antares-ethan/clickmend --skill clickmend
+npx skills add antares-ethan/patchtidy --skill patchtidy
 ```
 
 <details>
