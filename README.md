@@ -55,6 +55,22 @@ Unified PyTorch research lab across **Inference Efficiency (`DivMerge` VLM token
 
 MIT-licensed, local-first tools built around **reproducible visual evidence** — interactive browser demos, shrunk counterexamples, and self-contained offline reports.
 
+<a href="https://github.com/antares-ethan/turndrill"><strong>TurnDrill</strong></a> &nbsp;
+<a href="https://www.npmjs.com/package/turndrill"><img src="https://img.shields.io/badge/npm-0.1.1-CB3837?style=flat-square&amp;logo=npm" alt="TurnDrill 0.1.1 on npm" /></a>
+<a href="https://antares-ethan.github.io/turndrill/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="TurnDrill Live Demo" /></a>
+<a href="https://github.com/antares-ethan/turndrill/releases/tag/v0.1.1"><img src="https://img.shields.io/badge/Release-v0.1.1-2563EB?style=flat-square" alt="TurnDrill v0.1.1" /></a>
+
+**Your agent failed. Did your client report success?** TurnDrill replays six synthetic Codex app-server cases locally. With **Node.js 22+**, expect **6 PASS** lines from the sample client. No API key or model calls.
+
+```sh
+npx --yes turndrill@0.1.1 demo
+```
+
+[**See the false success and compare the fix →**](https://antares-ethan.github.io/turndrill/) · [GitHub](https://github.com/antares-ethan/turndrill) · [Matrix preview](https://raw.githubusercontent.com/antares-ethan/turndrill/main/docs/preview.png)
+
+<a href="https://antares-ethan.github.io/turndrill/"><img src="https://raw.githubusercontent.com/antares-ethan/turndrill/main/docs/turn-check.gif" alt="A failed turn appears as completed in the faulty client. The healthy client reports failed, then completes the next turn." width="560" /></a><br />
+<sub>Sample clients in a separate check of the same failed turn. Only the healthy client reports the failure correctly.</sub>
+
 <table>
   <tr>
     <td width="50%" valign="middle">
@@ -113,19 +129,6 @@ MIT-licensed, local-first tools built around **reproducible visual evidence** �
     </td>
     <td width="50%" valign="middle">
       <a href="https://antares-ethan.github.io/patchtidy/"><img src="https://raw.githubusercontent.com/antares-ethan/patchtidy/v0.1.0/docs/patchtidy.gif" alt="PatchTidy compares three snapshots. Only the staged change includes the end day." width="100%" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/antares-ethan/turndrill"><strong>TurnDrill</strong></a><br />
-      <a href="https://antares-ethan.github.io/turndrill/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="TurnDrill Live Demo" /></a>
-      <a href="https://github.com/antares-ethan/turndrill/releases/tag/v0.1.1"><img src="https://img.shields.io/badge/Release-v0.1.1-2563EB?style=flat-square" alt="TurnDrill v0.1.1" /></a>
-      <img src="https://img.shields.io/badge/TypeScript_%C2%B7_Node.js-1E293B?style=flat-square" alt="TypeScript Node.js" /><br />
-      <sub>Replay six synthetic Codex app-server sequences offline to catch false success and dropped errors. Check recovery with a second prompt on the same thread.</sub><br /><br />
-      <sub><a href="https://github.com/antares-ethan/turndrill">GitHub</a> · <a href="https://antares-ethan.github.io/turndrill/">Explore the 24 historical checks</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://antares-ethan.github.io/turndrill/"><img src="https://raw.githubusercontent.com/antares-ethan/turndrill/main/docs/preview.png" alt="TurnDrill compares historical codex-acp and T3 Code client behavior" width="100%" /></a>
     </td>
   </tr>
 </table>
