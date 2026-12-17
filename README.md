@@ -105,6 +105,19 @@ MIT-licensed, local-first tools built around **reproducible visual evidence** â€
       <a href="https://antares-ethan.github.io/pullplug/"><img src="https://raw.githubusercontent.com/antares-ethan/pullplug/main/docs/demo.gif" alt="Pullplug dependency fault-injection demo" width="100%" /></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/antares-ethan/turndrill"><strong>TurnDrill</strong></a><br />
+      <a href="https://antares-ethan.github.io/turndrill/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="TurnDrill Live Demo" /></a>
+      <a href="https://github.com/antares-ethan/turndrill/releases/tag/v0.1.1"><img src="https://img.shields.io/badge/Release-v0.1.1-2563EB?style=flat-square" alt="TurnDrill v0.1.1" /></a>
+      <img src="https://img.shields.io/badge/TypeScript_%C2%B7_Node.js-1E293B?style=flat-square" alt="TypeScript Node.js" /><br />
+      <sub>Replay six synthetic Codex app-server sequences offline to catch false success and dropped errors. Check recovery with a second prompt on the same thread.</sub><br /><br />
+      <sub><a href="https://github.com/antares-ethan/turndrill">GitHub</a> Â· <a href="https://antares-ethan.github.io/turndrill/">Explore the 24 historical checks</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://antares-ethan.github.io/turndrill/"><img src="https://raw.githubusercontent.com/antares-ethan/turndrill/main/docs/preview.png" alt="TurnDrill compares historical codex-acp and T3 Code client behavior" width="100%" /></a>
+    </td>
+  </tr>
 </table>
 
 **Install directly into Codex or Claude Code:**
