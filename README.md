@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/Research_Lab-antares--lab_v0.2-0F172A?style=flat-square&labelColor=2563EB&logo=pytorch&logoColor=white" alt="Antares Lab v0.2" /></a>
+  <a href="https://github.com/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/Research_Lab-antares--lab_v0.3-0F172A?style=flat-square&labelColor=2563EB&logo=pytorch&logoColor=white" alt="Antares Lab v0.3" /></a>
   <a href="https://github.com/vercel-labs/skills/pull/3109"><img src="https://img.shields.io/badge/Upstream-vercel--labs%2Fskills-0F172A?style=flat-square&labelColor=0284C7&logo=vercel&logoColor=white" alt="Upstream contributor to vercel-labs/skills" /></a>
   <a href="https://skills.sh/antares-ethan/diffseed"><img src="https://img.shields.io/badge/Skills-skills.sh_(3_live)-0F172A?style=flat-square&labelColor=4F46E5" alt="skills.sh" /></a>
   <a href="https://www.agensi.io/creators/ethan-pu"><img src="https://img.shields.io/badge/Agensi-Creator-0F172A?style=flat-square&labelColor=059669" alt="Agensi Creator" /></a>
@@ -28,15 +28,21 @@
 
 ### Model Optimization Research Lab
 
-<a href="https://github.com/antares-ethan/antares-lab"><strong>Antares Lab (v0.2)</strong></a> &nbsp;
+<a href="https://github.com/antares-ethan/antares-lab"><strong>Antares Lab (v0.3)</strong></a> &nbsp;
 <a href="https://github.com/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/PyTorch-CUDA_%7C_MPS_%7C_CPU-2563EB?style=flat-square" alt="PyTorch CUDA MPS CPU" /></a>
+<a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md"><img src="https://img.shields.io/badge/NSA_%C3%97_Sink--KIVI-18.2%C3%97_Decode_BW-0284C7?style=flat-square" alt="Native Sparse Attention x Sink-KIVI" /></a>
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md"><img src="https://img.shields.io/badge/Rec--Agent-RQ--VAE_%2B_Trie_%2B_GRPO-4F46E5?style=flat-square" alt="Generative Rec Agent" /></a>
-<a href="https://github.com/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/Sink--KIVI_%C3%97_DivMerge-12.6%C3%97%E2%80%9320.2%C3%97_KV-0284C7?style=flat-square" alt="Sink-KIVI x DivMerge Co-Design" /></a>
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-1E293B?style=flat-square" alt="MIT License" /></a>
 
-Unified PyTorch research lab across **Inference Efficiency (`DivMerge` VLM token pruning + `Sink-KIVI` bit-packed KV quantization)**, **RL Post-Training (`GRPOOptimizer` + Schulman-k3 KL)**, and an **End-to-End Generative Recommendation Agent (`RQ-VAE` Semantic IDs + Dynamic Prefix-Trie + Memory/Tools/Reflection + GRPO)** — with 103 verified tests and bilingual <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md">Architecture Blueprint RFC</a>.
+Unified PyTorch research lab across **Inference Efficiency (`NSA` three-branch Native Sparse Attention + `Sink-KIVI` bit-packed KV quantization + `DivMerge` VLM token pruning)**, **RL Post-Training (`GRPOOptimizer` + Schulman-k3 KL)**, and an **End-to-End Generative Recommendation Agent (`RQ-VAE` Semantic IDs + Dynamic Prefix-Trie + Memory/Tools/Reflection + GRPO)** — with 134 verified tests and bilingual Architecture Blueprint RFCs (<a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md">NSA</a> · <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md">Rec-Agent</a>).
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/sparse_attention_frontier.png" alt="Antares Lab Native Sparse Attention Scaling, NIAH Block-Boundary Retrieval and Joint NSA x Sink-KIVI Co-Design Frontier" width="100%" /></a><br />
+      <sub><strong>Native Sparse Attention (NSA) × Sink-KIVI (v0.3):</strong> 3.92× batched decode speedup at S=4096 (5.34× active KV sparsity), 94.4% NIAH recall (+38.9 pp on block-boundary straddles vs Block Top-K), and 18.21× effective decode KV bandwidth reduction at G=64=l' (up to 31.36× at 2-bit).</sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/rec_agent_ablation.png" alt="Antares Lab End-to-End Generative Recommendation Agent GRPO Curve and 5-System Ablation" width="100%" /></a><br />
