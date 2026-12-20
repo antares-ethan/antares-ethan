@@ -1,97 +1,337 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-label="Research Architecture — From LLM and Multimodal Models to Deterministic Verification and Inspectable Artifacts">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="356" viewBox="0 0 1200 356" role="img" aria-labelledby="arch-dark-title arch-dark-desc">
+  <title id="arch-dark-title">Research Map — Coding Agent Reliability and Model Experiments</title>
+  <desc id="arch-dark-desc">Dark theme research map showing two parallel workstreams. Coding Agent Reliability covers TurnDrill for client protocol checks, DiffSeed for refactor behavior divergence, and PatchTidy for staged patch verification. Model Experiments in Antares Lab covers sparse attention, KV quantization, pruning, and RL post-training.</desc>
+
   <defs>
-    <linearGradient id="arch-bg-d" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070B14" />
-      <stop offset="100%" stop-color="#0D1426" />
+    <style>
+      .arch-desktop { display: inline; }
+      .arch-mobile { display: none; }
+      .sig-flow {
+        stroke-dasharray: 6 6;
+        animation: dash-move 2.2s linear infinite;
+      }
+      .pulse-node {
+        animation: soft-pulse 3.4s ease-in-out infinite;
+      }
+      .twinkle {
+        animation: soft-pulse 4.4s ease-in-out 1s infinite;
+      }
+      @keyframes dash-move {
+        from { stroke-dashoffset: 24; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes soft-pulse {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.42; }
+      }
+      @media (max-width: 540px) {
+        .arch-desktop { display: none; }
+        .arch-mobile { display: inline; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sig-flow, .pulse-node, .twinkle {
+          animation: none !important;
+        }
+      }
+    </style>
+
+    <linearGradient id="arch-bg-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050914" />
+      <stop offset="52%" stop-color="#0A1224" />
+      <stop offset="100%" stop-color="#101A32" />
     </linearGradient>
-    <linearGradient id="stage2-stroke-d" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.65" />
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.55" />
+
+    <radialGradient id="glow-rel-d" cx="32%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0A1224" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-lab-d" cx="88%" cy="68%" r="38%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#EA580C" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0A1224" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="bar-rel-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="52%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" />
     </linearGradient>
-    <pattern id="arch-dots-d" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.8" fill="#64748B" fill-opacity="0.22" />
+
+    <linearGradient id="bar-lab-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="frontier-d" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="55%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#FBBF24" />
+    </linearGradient>
+
+    <pattern id="arch-dots-d" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#94A3B8" fill-opacity="0.14" />
     </pattern>
+
+    <clipPath id="arch-clip-d">
+      <rect x="0.5" y="0.5" width="1199" height="355" rx="18" />
+    </clipPath>
   </defs>
 
-  <rect x="0.5" y="0.5" width="1199" height="275" rx="18" fill="url(#arch-bg-d)" stroke="#1E293B" stroke-width="1" />
-  <rect x="1" y="1" width="1198" height="274" rx="18" fill="url(#arch-dots-d)" />
+  <g clip-path="url(#arch-clip-d)">
+    <rect x="0" y="0" width="1200" height="356" fill="url(#arch-bg-d)" />
+    <rect x="0" y="0" width="1200" height="356" fill="url(#arch-dots-d)" />
+    <rect x="0" y="0" width="1200" height="356" fill="url(#glow-rel-d)" />
+    <rect x="0" y="0" width="1200" height="356" fill="url(#glow-lab-d)" />
 
-  <!-- Header label -->
-  <text x="36" y="34" fill="#64748B" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.8">RESEARCH SYSTEM ARCHITECTURE · FOUNDATION MODELS × DETERMINISTIC LOCAL VERIFICATION</text>
+    <!-- DESKTOP LAYOUT (> 540px): 4-column parallel-track research map -->
+    <g class="arch-desktop">
+      <g fill="#E2E8F0">
+        <circle cx="432" cy="34" r="1.2" opacity="0.45" />
+        <circle cx="792" cy="28" r="1.4" opacity="0.55" fill="#7DD3FC" class="twinkle" />
+        <circle cx="1142" cy="34" r="1.5" opacity="0.68" fill="#FDE68A" class="pulse-node" />
+        <circle cx="1164" cy="64" r="1.0" opacity="0.42" />
+        <circle cx="858" cy="342" r="1.1" opacity="0.40" fill="#A5B4FC" />
+      </g>
 
-  <!-- Animated flow conduits -->
-  <g fill="none" stroke-linecap="round">
-    <line x1="352" y1="146" x2="410" y2="146" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.8" stroke-dasharray="5 5">
-      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.4s" repeatCount="indefinite" />
-    </line>
-    <polygon points="410,141 420,146 410,151" fill="#38BDF8" fill-opacity="0.8" />
+      <!-- Track A Header -->
+      <g>
+        <circle cx="38" cy="36" r="4" fill="#38BDF8" class="pulse-node" />
+        <text x="54" y="42" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2">CODING AGENT RELIABILITY</text>
+        <rect x="28" y="54" width="812" height="2" rx="1" fill="url(#bar-rel-d)" opacity="0.72" />
+      </g>
 
-    <line x1="780" y1="146" x2="838" y2="146" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1.8" stroke-dasharray="5 5">
-      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.4s" repeatCount="indefinite" />
-    </line>
-    <polygon points="838,141 848,146 838,151" fill="#F59E0B" fill-opacity="0.85" />
+      <!-- Parallel Track Divider -->
+      <g>
+        <line x1="858" y1="30" x2="858" y2="328" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 6" />
+        <path d="M 858 172 L 862 178 L 858 184 L 854 178 Z" fill="#64748B" opacity="0.85" />
+      </g>
+
+      <!-- Track B Header -->
+      <g>
+        <circle cx="886" cy="36" r="4" fill="#F59E0B" class="pulse-node" />
+        <text x="902" y="42" fill="#FCD34D" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2">MODEL EXPERIMENTS</text>
+        <rect x="876" y="54" width="296" height="2" rx="1" fill="url(#bar-lab-d)" opacity="0.82" />
+      </g>
+
+      <!-- CARD 1: TurnDrill -->
+      <g>
+        <rect x="28" y="72" width="258" height="256" rx="14" fill="#0D1629" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2" />
+        <rect x="42" y="73" width="230" height="3" rx="1.5" fill="#38BDF8" opacity="0.78" />
+        <text x="48" y="110" fill="#F8FAFC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">TurnDrill</text>
+        <text x="48" y="135" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Client protocol</text>
+
+        <rect x="44" y="154" width="226" height="154" rx="11" fill="#070D1B" stroke="#1E293B" stroke-width="1" />
+        <rect x="54" y="216" width="66" height="30" rx="7" fill="#131F36" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.2" />
+        <text x="87" y="236" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="600">failed</text>
+
+        <path d="M 120 227 C 138 227, 138 194, 158 194" fill="none" stroke="#F87171" stroke-opacity="0.78" stroke-width="1.8" stroke-dasharray="4 4" />
+        <path d="M 120 235 C 138 235, 138 268, 158 268" fill="none" stroke="#34D399" stroke-opacity="0.40" stroke-width="2.2" />
+        <path d="M 120 235 C 138 235, 138 268, 158 268" fill="none" stroke="#6EE7B7" stroke-width="2" class="sig-flow" />
+
+        <rect x="158" y="179" width="102" height="30" rx="7" fill="#2A1219" stroke="#F87171" stroke-opacity="0.55" stroke-width="1.2" />
+        <text x="199" y="199" text-anchor="middle" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600">end_turn</text>
+        <circle cx="246" cy="194" r="7.5" fill="#7F1D1D" />
+        <path d="M 243 191 L 249 197 M 249 191 L 243 197" stroke="#FCA5A5" stroke-width="1.6" stroke-linecap="round" />
+
+        <rect x="158" y="253" width="102" height="30" rx="7" fill="#0B2922" stroke="#34D399" stroke-opacity="0.72" stroke-width="1.3" />
+        <text x="199" y="273" text-anchor="middle" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="700">-32603</text>
+        <circle cx="246" cy="268" r="7.5" fill="#065F46" />
+        <path d="M 242.5 268 L 245 270.8 L 249.8 265.2" fill="none" stroke="#6EE7B7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+
+      <!-- CARD 2: DiffSeed -->
+      <g>
+        <rect x="305" y="72" width="258" height="256" rx="14" fill="#0D1629" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2" />
+        <rect x="319" y="73" width="230" height="3" rx="1.5" fill="#818CF8" opacity="0.82" />
+        <text x="325" y="110" fill="#F8FAFC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">DiffSeed</text>
+        <text x="325" y="135" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Refactor behavior</text>
+
+        <rect x="321" y="154" width="226" height="154" rx="11" fill="#070D1B" stroke="#1E293B" stroke-width="1" />
+        <g stroke="#1E293B" stroke-width="1">
+          <line x1="335" y1="190" x2="533" y2="190" />
+          <line x1="335" y1="226" x2="533" y2="226" />
+          <line x1="335" y1="262" x2="533" y2="262" />
+        </g>
+
+        <path d="M 337 224 C 362 214, 384 218, 412 222 C 442 226, 466 188, 528 186" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M 337 226 C 362 216, 384 220, 412 224 C 442 228, 468 264, 528 266" fill="none" stroke="#A78BFA" stroke-width="2.4" stroke-linecap="round" />
+
+        <line x1="478" y1="198" x2="478" y2="256" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="3 3" />
+        <g stroke="#FBBF24" stroke-width="1.8" fill="none" stroke-linecap="round">
+          <path d="M 465 216 L 461 216 L 461 238 L 465 238" />
+          <path d="M 491 216 L 495 216 L 495 238 L 491 238" />
+        </g>
+        <circle cx="478" cy="227" r="11" fill="#F59E0B" fill-opacity="0.20" class="pulse-node" />
+        <circle cx="478" cy="227" r="4.8" fill="#FBBF24" />
+        <circle cx="478" cy="227" r="2" fill="#FFFBEB" />
+
+        <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600">
+          <circle cx="342" cy="291" r="3.5" fill="#38BDF8" />
+          <text x="351" y="295" fill="#94A3B8">old</text>
+          <circle cx="394" cy="291" r="3.5" fill="#A78BFA" />
+          <text x="403" y="295" fill="#94A3B8">new</text>
+          <circle cx="450" cy="291" r="3.5" fill="#FBBF24" />
+          <text x="459" y="295" fill="#FDE68A">min diff</text>
+        </g>
+      </g>
+
+      <!-- CARD 3: PatchTidy -->
+      <g>
+        <rect x="582" y="72" width="258" height="256" rx="14" fill="#0D1629" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2" />
+        <rect x="596" y="73" width="230" height="3" rx="1.5" fill="#34D399" opacity="0.80" />
+        <text x="602" y="110" fill="#F8FAFC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">PatchTidy</text>
+        <text x="602" y="135" fill="#94A3B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Staged patch</text>
+
+        <rect x="598" y="154" width="226" height="154" rx="11" fill="#070D1B" stroke="#1E293B" stroke-width="1" />
+
+        <rect x="610" y="170" width="60" height="122" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+        <text x="640" y="191" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600">HEAD</text>
+        <rect x="620" y="206" width="40" height="8" rx="3" fill="#334155" />
+        <rect x="620" y="222" width="32" height="8" rx="3" fill="#334155" />
+        <rect x="620" y="238" width="36" height="8" rx="3" fill="#334155" />
+        <rect x="620" y="254" width="26" height="8" rx="3" fill="#1E293B" />
+
+        <rect x="681" y="166" width="60" height="130" rx="8" fill="#092420" stroke="#34D399" stroke-width="1.6" />
+        <text x="711" y="188" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700">Staged</text>
+        <rect x="691" y="204" width="40" height="8" rx="3" fill="#1E3A34" />
+        <rect x="691" y="220" width="40" height="10" rx="3" fill="#34D399" class="pulse-node" />
+        <rect x="691" y="238" width="34" height="8" rx="3" fill="#1E3A34" />
+        <circle cx="711" cy="272" r="10" fill="#065F46" />
+        <path d="M 706.5 272 L 709.6 275.2 L 715.8 268.6" fill="none" stroke="#A7F3D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+        <rect x="752" y="170" width="60" height="122" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+        <text x="782" y="191" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600">Work</text>
+        <rect x="762" y="206" width="40" height="8" rx="3" fill="#334155" />
+        <rect x="762" y="222" width="38" height="8" rx="3" fill="#334155" />
+        <rect x="762" y="238" width="30" height="8" rx="3" fill="#475569" />
+        <rect x="762" y="254" width="40" height="8" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+      </g>
+
+      <!-- CARD 4: Antares Lab -->
+      <g>
+        <rect x="876" y="72" width="296" height="256" rx="14" fill="#10182C" fill-opacity="0.94" stroke="#334155" stroke-width="1.2" />
+        <rect x="890" y="73" width="268" height="3" rx="1.5" fill="#F59E0B" opacity="0.88" />
+        <text x="898" y="110" fill="#F8FAFC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">Antares Lab</text>
+        <text x="898" y="135" fill="#CBD5E1" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Efficient inference</text>
+
+        <rect x="894" y="154" width="260" height="154" rx="11" fill="#070D1B" stroke="#1E293B" stroke-width="1" />
+
+        <g transform="translate(912, 174)">
+          <rect x="0" y="0" width="18" height="18" rx="4" fill="#38BDF8" fill-opacity="0.88" />
+          <rect x="22" y="0" width="18" height="18" rx="4" fill="#1E293B" />
+          <rect x="44" y="0" width="18" height="18" rx="4" fill="#1E293B" />
+          <rect x="66" y="0" width="18" height="18" rx="4" fill="#1E293B" />
+
+          <rect x="0" y="22" width="18" height="18" rx="4" fill="#F59E0B" fill-opacity="0.78" />
+          <rect x="22" y="22" width="18" height="18" rx="4" fill="#38BDF8" fill-opacity="0.88" />
+          <rect x="44" y="22" width="18" height="18" rx="4" fill="#1E293B" />
+          <rect x="66" y="22" width="18" height="18" rx="4" fill="#1E293B" />
+
+          <rect x="0" y="44" width="18" height="18" rx="4" fill="#F59E0B" fill-opacity="0.72" />
+          <rect x="22" y="44" width="18" height="18" rx="4" fill="#1E293B" />
+          <rect x="44" y="44" width="18" height="18" rx="4" fill="#38BDF8" fill-opacity="0.88" />
+          <rect x="66" y="44" width="18" height="18" rx="4" fill="#1E293B" />
+
+          <rect x="0" y="66" width="18" height="18" rx="4" fill="#F59E0B" fill-opacity="0.82" />
+          <rect x="22" y="66" width="18" height="18" rx="4" fill="#818CF8" fill-opacity="0.65" />
+          <rect x="44" y="66" width="18" height="18" rx="4" fill="#1E293B" />
+          <rect x="66" y="66" width="18" height="18" rx="4" fill="#38BDF8" fill-opacity="0.92" />
+        </g>
+
+        <g>
+          <line x1="1024" y1="258" x2="1136" y2="258" stroke="#334155" stroke-width="1.3" />
+          <line x1="1024" y1="176" x2="1024" y2="258" stroke="#334155" stroke-width="1.3" />
+          <circle cx="1044" cy="242" r="3" fill="#475569" />
+          <circle cx="1064" cy="228" r="3" fill="#475569" />
+          <circle cx="1092" cy="220" r="3" fill="#475569" />
+          <path d="M 1034 248 C 1054 202, 1082 188, 1126 184" fill="none" stroke="url(#frontier-d)" stroke-width="2.6" stroke-linecap="round" />
+          <circle cx="1084" cy="193" r="10" fill="#F59E0B" fill-opacity="0.24" class="pulse-node" />
+          <circle cx="1084" cy="193" r="4.5" fill="#FBBF24" />
+          <circle cx="1084" cy="193" r="1.8" fill="#FFFBEB" />
+        </g>
+
+        <text x="1024" y="294" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="600">Sparse · KV Quant · RL</text>
+      </g>
+    </g>
+
+    <!-- NARROW / MOBILE LAYOUT (<= 540px): Bold 2x2 tiles with high-recognition icons and >=13px project names at 308px -->
+    <g class="arch-mobile">
+      <!-- Tile 1 (Top-Left): TurnDrill -->
+      <g>
+        <rect x="24" y="22" width="564" height="146" rx="16" fill="#0D1629" fill-opacity="0.94" stroke="#1E293B" stroke-width="2" />
+        <rect x="44" y="24" width="524" height="4" rx="2" fill="#38BDF8" opacity="0.88" />
+        <!-- Iconic protocol split emblem -->
+        <rect x="44" y="42" width="114" height="106" rx="14" fill="#070D1B" stroke="#1E293B" stroke-width="1.6" />
+        <circle cx="67" cy="95" r="9" fill="#38BDF8" />
+        <path d="M 76 91 C 94 91, 96 68, 116 68" fill="none" stroke="#F87171" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="6 6" />
+        <path d="M 76 99 C 94 99, 96 122, 116 122" fill="none" stroke="#34D399" stroke-width="5" stroke-linecap="round" />
+        <circle cx="132" cy="68" r="14" fill="#7F1D1D" stroke="#F87171" stroke-width="2.5" />
+        <path d="M 126 62 L 138 74 M 138 62 L 126 74" stroke="#FCA5A5" stroke-width="3.2" stroke-linecap="round" />
+        <circle cx="132" cy="122" r="14" fill="#065F46" stroke="#34D399" stroke-width="2.5" />
+        <path d="M 125 122 L 130 127 L 140 116" fill="none" stroke="#A7F3D0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+
+        <text x="182" y="92" fill="#F8FAFC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1">TurnDrill</text>
+        <text x="182" y="136" fill="#7DD3FC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="600">Client checks</text>
+      </g>
+
+      <!-- Tile 2 (Top-Right): DiffSeed -->
+      <g>
+        <rect x="612" y="22" width="564" height="146" rx="16" fill="#0D1629" fill-opacity="0.94" stroke="#1E293B" stroke-width="2" />
+        <rect x="632" y="24" width="524" height="4" rx="2" fill="#818CF8" opacity="0.88" />
+        <!-- Iconic diverging curves + counterexample dot -->
+        <rect x="632" y="42" width="114" height="106" rx="14" fill="#070D1B" stroke="#1E293B" stroke-width="1.6" />
+        <path d="M 646 94 C 668 90, 678 92, 694 84 C 708 76, 718 62, 736 60" fill="none" stroke="#38BDF8" stroke-width="5" stroke-linecap="round" />
+        <path d="M 646 96 C 668 92, 678 96, 694 106 C 708 116, 718 128, 736 130" fill="none" stroke="#A78BFA" stroke-width="5" stroke-linecap="round" />
+        <circle cx="712" cy="95" r="16" fill="#F59E0B" fill-opacity="0.24" class="pulse-node" />
+        <circle cx="712" cy="95" r="8" fill="#FBBF24" />
+        <circle cx="712" cy="95" r="3.2" fill="#FFFBEB" />
+
+        <text x="770" y="92" fill="#F8FAFC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1">DiffSeed</text>
+        <text x="770" y="136" fill="#C4B5FD" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="600">Refactor diff</text>
+      </g>
+
+      <!-- Tile 3 (Bottom-Left): PatchTidy -->
+      <g>
+        <rect x="24" y="188" width="564" height="146" rx="16" fill="#0D1629" fill-opacity="0.94" stroke="#1E293B" stroke-width="2" />
+        <rect x="44" y="190" width="524" height="4" rx="2" fill="#34D399" opacity="0.88" />
+        <!-- Iconic 3-snapshot staged highlight emblem -->
+        <rect x="44" y="208" width="114" height="106" rx="14" fill="#070D1B" stroke="#1E293B" stroke-width="1.6" />
+        <rect x="54" y="224" width="24" height="74" rx="5" fill="#1E293B" />
+        <rect x="88" y="218" width="28" height="86" rx="6" fill="#092420" stroke="#34D399" stroke-width="3" />
+        <rect x="94" y="232" width="16" height="10" rx="3" fill="#34D399" />
+        <path d="M 95 276 L 100 282 L 111 269" fill="none" stroke="#6EE7B7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+        <rect x="126" y="224" width="24" height="74" rx="5" fill="#1E293B" />
+        <rect x="130" y="278" width="16" height="10" rx="3" fill="#F59E0B" fill-opacity="0.7" />
+
+        <text x="182" y="258" fill="#F8FAFC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1">PatchTidy</text>
+        <text x="182" y="302" fill="#6EE7B7" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="600">Staged patch</text>
+      </g>
+
+      <!-- Tile 4 (Bottom-Right): Antares Lab (parallel track with amber frame) -->
+      <g>
+        <rect x="612" y="188" width="564" height="146" rx="16" fill="#111A2E" fill-opacity="0.96" stroke="#B45309" stroke-opacity="0.75" stroke-width="2.2" />
+        <rect x="632" y="190" width="524" height="4" rx="2" fill="#F59E0B" opacity="0.95" />
+        <!-- Iconic sparse attention + frontier emblem -->
+        <rect x="632" y="208" width="114" height="106" rx="14" fill="#070D1B" stroke="#334155" stroke-width="1.6" />
+        <g transform="translate(646, 222)">
+          <rect x="0" y="0" width="22" height="22" rx="5" fill="#38BDF8" />
+          <rect x="28" y="0" width="22" height="22" rx="5" fill="#1E293B" />
+          <rect x="56" y="0" width="22" height="22" rx="5" fill="#1E293B" />
+          <rect x="0" y="28" width="22" height="22" rx="5" fill="#F59E0B" />
+          <rect x="28" y="28" width="22" height="22" rx="5" fill="#38BDF8" />
+          <rect x="56" y="28" width="22" height="22" rx="5" fill="#1E293B" />
+          <rect x="0" y="56" width="22" height="22" rx="5" fill="#F59E0B" />
+          <rect x="28" y="56" width="22" height="22" rx="5" fill="#818CF8" />
+          <rect x="56" y="56" width="22" height="22" rx="5" fill="#FBBF24" />
+        </g>
+
+        <text x="770" y="258" fill="#F8FAFC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1">Antares Lab</text>
+        <text x="770" y="302" fill="#FCD34D" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="600">Model lab</text>
+      </g>
+    </g>
   </g>
 
-  <!-- Stage 01: Foundation Layer -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
-    <rect x="36" y="54" width="316" height="192" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
-    <text x="56" y="80" fill="#38BDF8" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">01 · FOUNDATION LAYER</text>
-    <text x="56" y="106" fill="#F8FAFC" font-size="17" font-weight="600">LLM &amp; Multimodal Models</text>
-
-    <rect x="56" y="122" width="276" height="30" rx="8" fill="#131F36" stroke="#1E3A5F" stroke-width="1" />
-    <circle cx="71" cy="137" r="3" fill="#38BDF8" />
-    <text x="83" y="141" fill="#E2E8F0" font-size="12.5">Structured Reasoning &amp; Tool Use</text>
-
-    <rect x="56" y="160" width="276" height="30" rx="8" fill="#131F36" stroke="#312E81" stroke-width="1" />
-    <circle cx="71" cy="175" r="3" fill="#818CF8" />
-    <text x="83" y="179" fill="#E2E8F0" font-size="12.5">Vision-Language Understanding (VLM)</text>
-
-    <rect x="56" y="198" width="276" height="30" rx="8" fill="#131F36" stroke="#451A03" stroke-width="1" />
-    <circle cx="71" cy="213" r="3" fill="#F59E0B" />
-    <text x="83" y="217" fill="#E2E8F0" font-size="12.5">Generative Visual Priors</text>
-  </g>
-
-  <!-- Stage 02: Grounding & Verification Core -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
-    <rect x="422" y="54" width="356" height="192" rx="14" fill="#0F172A" fill-opacity="0.95" stroke="url(#stage2-stroke-d)" stroke-width="1.5" />
-    <text x="442" y="80" fill="#A5B4FC" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">02 · GROUNDING &amp; VERIFICATION ENGINE</text>
-    <text x="442" y="106" fill="#F8FAFC" font-size="17" font-weight="600">Deterministic Local Harnesses</text>
-
-    <!-- 2x2 sub-cards inside Stage 02 -->
-    <rect x="442" y="122" width="152" height="48" rx="9" fill="#131E35" stroke="#1E293B" stroke-width="1" />
-    <text x="454" y="142" fill="#7DD3FC" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">DiffSeed</text>
-    <text x="454" y="159" fill="#94A3B8" font-size="11">Counterexample shrink</text>
-
-    <rect x="606" y="122" width="152" height="48" rx="9" fill="#131E35" stroke="#1E293B" stroke-width="1" />
-    <text x="618" y="142" fill="#A5B4FC" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">TweenPrint</text>
-    <text x="618" y="159" fill="#94A3B8" font-size="11">CV motion → CSS</text>
-
-    <rect x="442" y="180" width="152" height="48" rx="9" fill="#131E35" stroke="#1E293B" stroke-width="1" />
-    <text x="454" y="200" fill="#6EE7B7" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">ClickMend</text>
-    <text x="454" y="217" fill="#94A3B8" font-size="11">VLM UI screen diff</text>
-
-    <rect x="606" y="180" width="152" height="48" rx="9" fill="#131E35" stroke="#1E293B" stroke-width="1" />
-    <text x="618" y="200" fill="#FDE68A" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Pullplug</text>
-    <text x="618" y="217" fill="#94A3B8" font-size="11">Origin fault injection</text>
-  </g>
-
-  <!-- Stage 03: Inspectable Artifacts & Products -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
-    <rect x="850" y="54" width="314" height="192" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
-    <text x="870" y="80" fill="#FBBF24" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">03 · EVIDENCE &amp; CRAFT</text>
-    <text x="870" y="106" fill="#F8FAFC" font-size="17" font-weight="600">Inspectable Outputs</text>
-
-    <rect x="870" y="122" width="274" height="30" rx="8" fill="#131F36" stroke="#1E293B" stroke-width="1" />
-    <circle cx="885" cy="137" r="3" fill="#34D399" />
-    <text x="897" y="141" fill="#E2E8F0" font-size="12.5">Replays, Diff Sliders &amp; Unit Tests</text>
-
-    <rect x="870" y="160" width="274" height="30" rx="8" fill="#131F36" stroke="#1E293B" stroke-width="1" />
-    <circle cx="885" cy="175" r="3" fill="#38BDF8" />
-    <text x="897" y="179" fill="#E2E8F0" font-size="12.5">Composable SKILL.md (MIT)</text>
-
-    <rect x="870" y="198" width="274" height="30" rx="8" fill="#131F36" stroke="#1E293B" stroke-width="1" />
-    <circle cx="885" cy="213" r="3" fill="#F59E0B" />
-    <text x="897" y="217" fill="#E2E8F0" font-size="12.5">5K Apple Systems &amp; Swift 6 Tools</text>
-  </g>
+  <rect x="0.5" y="0.5" width="1199" height="355" rx="18" fill="none" stroke="#1E293B" stroke-width="1" />
 </svg>

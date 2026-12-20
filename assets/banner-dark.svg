@@ -1,157 +1,303 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Ethan Pu — AI Researcher in LLM and Multimodal Algorithms">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="banner-dark-title banner-dark-desc">
+  <title id="banner-dark-title">Ethan Pu — AI Systems Researcher focused on Coding Agent Reliability</title>
+  <desc id="banner-dark-desc">Dark theme header graphic for Ethan Pu, AI Systems Researcher working on Coding Agent Reliability, paired with an amber Antares star core surrounded by layered blue, indigo, and cyan orbital tracks and glowing tracking nodes.</desc>
+
   <defs>
-    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#050811" />
-      <stop offset="52%" stop-color="#0A1020" />
-      <stop offset="100%" stop-color="#111A30" />
+    <style>
+      .orbit-slow {
+        transform-box: view-box;
+        transform-origin: 936px 142px;
+        animation: spin-cw 68s linear infinite;
+      }
+      .orbit-mid {
+        transform-box: view-box;
+        transform-origin: 936px 142px;
+        animation: spin-ccw 44s linear infinite;
+      }
+      .orbit-fast {
+        transform-box: view-box;
+        transform-origin: 936px 142px;
+        animation: spin-cw 28s linear infinite;
+      }
+      .core-halo {
+        transform-box: view-box;
+        transform-origin: 936px 142px;
+        animation: pulse-halo 4.6s ease-in-out infinite;
+      }
+      .twinkle-a {
+        animation: twinkle 3.8s ease-in-out infinite;
+      }
+      .twinkle-b {
+        animation: twinkle 5.2s ease-in-out 1.4s infinite;
+      }
+      .beacon {
+        animation: twinkle 2.8s ease-in-out infinite;
+      }
+      .t-kicker {
+        font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+        font-size: 22px;
+        font-weight: 600;
+        letter-spacing: 2.4px;
+      }
+      .t-name {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 72px;
+        font-weight: 700;
+        letter-spacing: -1.6px;
+      }
+      .t-focus {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 35px;
+        font-weight: 600;
+        letter-spacing: -0.4px;
+      }
+      .celestial-art {
+        transform-box: view-box;
+        transform-origin: 936px 142px;
+      }
+      @keyframes spin-cw {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spin-ccw {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes pulse-halo {
+        0%, 100% { opacity: 0.92; transform: scale(1); }
+        50% { opacity: 0.52; transform: scale(1.16); }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.35; }
+      }
+      @media (max-width: 540px) {
+        .coord-label {
+          display: none;
+        }
+        .beacon {
+          transform: translate(-14px, -16px) scale(1.25);
+          transform-box: fill-box;
+          transform-origin: center;
+        }
+        .t-kicker {
+          font-size: 38px;
+          font-weight: 700;
+          letter-spacing: 0.6px;
+          transform: translate(-12px, -16px);
+        }
+        .t-name {
+          font-size: 88px;
+          letter-spacing: -2px;
+          transform: translate(-12px, -4px);
+        }
+        .accent-bar {
+          transform: translate(-12px, 0px) scaleX(1.38);
+          transform-box: fill-box;
+          transform-origin: left center;
+        }
+        .t-focus {
+          font-size: 46px;
+          font-weight: 700;
+          letter-spacing: -0.8px;
+          transform: translate(-12px, 14px);
+        }
+        .celestial-art {
+          transform: translate(86px, 0px) scale(0.84);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .orbit-slow, .orbit-mid, .orbit-fast, .core-halo, .twinkle-a, .twinkle-b, .beacon {
+          animation: none !important;
+        }
+      }
+    </style>
+
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040712" />
+      <stop offset="48%" stop-color="#091124" />
+      <stop offset="100%" stop-color="#111C36" />
     </linearGradient>
-    <radialGradient id="glow-cyan" cx="80%" cy="52%" r="38%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
-      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.09" />
-      <stop offset="100%" stop-color="#0A1020" stop-opacity="0" />
+
+    <radialGradient id="nebula-cyan" cx="78%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24" />
+      <stop offset="48%" stop-color="#6366F1" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#091124" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glow-amber" cx="82%" cy="54%" r="15%">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.44" />
-      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+
+    <radialGradient id="nebula-violet" cx="67%" cy="76%" r="34%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#091124" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="accent-bar" x1="0" y1="0" x2="1" y2="0">
+
+    <radialGradient id="antares-glow" cx="78%" cy="51%" r="22%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.52" />
+      <stop offset="28%" stop-color="#F59E0B" stop-opacity="0.30" />
+      <stop offset="64%" stop-color="#EA580C" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#091124" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="star-core-grad" cx="42%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="38%" stop-color="#FCD34D" />
+      <stop offset="78%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </radialGradient>
+
+    <linearGradient id="accent-rule" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="50%" stop-color="#818CF8" />
-      <stop offset="85%" stop-color="#F59E0B" />
+      <stop offset="48%" stop-color="#818CF8" />
+      <stop offset="82%" stop-color="#F59E0B" />
       <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
     </linearGradient>
-    <pattern id="grid-dark" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
+
+    <linearGradient id="arc-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.06" />
+    </linearGradient>
+
+    <linearGradient id="arc-indigo" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.90" />
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.05" />
+    </linearGradient>
+
+    <linearGradient id="arc-teal" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.88" />
+      <stop offset="55%" stop-color="#2DD4BF" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.04" />
+    </linearGradient>
+
+    <pattern id="dot-grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#94A3B8" fill-opacity="0.14" />
     </pattern>
-    <clipPath id="card-clip">
-      <rect x="0.5" y="0.5" width="1199" height="339" rx="20" />
+
+    <clipPath id="banner-clip-dark">
+      <rect x="0.5" y="0.5" width="1199" height="279" rx="18" />
     </clipPath>
   </defs>
 
-  <g clip-path="url(#card-clip)">
-    <rect x="0" y="0" width="1200" height="340" fill="url(#bg-dark)" />
-    <rect x="0" y="0" width="1200" height="340" fill="url(#grid-dark)" />
-    <rect x="0" y="0" width="1200" height="340" fill="url(#glow-cyan)" />
-    <rect x="0" y="0" width="1200" height="340" fill="url(#glow-amber)" />
+  <g clip-path="url(#banner-clip-dark)">
+    <rect x="0" y="0" width="1200" height="280" fill="url(#bg-dark)" />
+    <rect x="0" y="0" width="1200" height="280" fill="url(#dot-grid-dark)" />
+    <rect x="0" y="0" width="1200" height="280" fill="url(#nebula-cyan)" />
+    <rect x="0" y="0" width="1200" height="280" fill="url(#nebula-violet)" />
+    <rect x="0" y="0" width="1200" height="280" fill="url(#antares-glow)" />
 
-    <!-- Top telemetry hairline bar -->
-    <rect x="0" y="0" width="1200" height="44" fill="#0F172A" fill-opacity="0.52" />
-    <line x1="0" y1="44" x2="1200" y2="44" stroke="#1E293B" stroke-width="1" />
-    <circle cx="64" cy="22" r="4" fill="#34D399">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" />
-    </circle>
-    <text x="78" y="26" fill="#94A3B8" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.8">ANTARES RESEARCH · OPEN ARTIFACTS &amp; VERIFIABLE AGENTS</text>
-    <text x="1140" y="26" text-anchor="end" fill="#64748B" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">α Sco · 16h 29m · -26°25'</text>
+    <g fill="#E2E8F0">
+      <circle cx="622" cy="46" r="1.2" opacity="0.55" />
+      <circle cx="676" cy="24" r="1.5" opacity="0.72" fill="#BAE6FD" />
+      <circle cx="718" cy="78" r="1.0" opacity="0.48" />
+      <circle cx="752" cy="36" r="1.8" opacity="0.82" fill="#E0E7FF" class="twinkle-a" />
+      <circle cx="808" cy="22" r="1.1" opacity="0.50" />
+      <circle cx="852" cy="54" r="1.3" opacity="0.64" fill="#FDE68A" />
+      <circle cx="1012" cy="28" r="1.4" opacity="0.70" fill="#BAE6FD" />
+      <circle cx="1078" cy="44" r="1.8" opacity="0.85" fill="#FEF3C7" class="twinkle-b" />
+      <circle cx="1138" cy="64" r="1.2" opacity="0.58" />
+      <circle cx="1166" cy="118" r="1.5" opacity="0.68" fill="#C4B5FD" />
+      <circle cx="1148" cy="196" r="1.1" opacity="0.54" />
+      <circle cx="1116" cy="244" r="1.7" opacity="0.78" fill="#99F6E4" class="twinkle-a" />
+      <circle cx="1054" cy="258" r="1.0" opacity="0.46" />
+      <circle cx="848" cy="252" r="1.5" opacity="0.74" fill="#BAE6FD" class="twinkle-b" />
+      <circle cx="780" cy="236" r="1.2" opacity="0.56" />
+      <circle cx="702" cy="248" r="1.6" opacity="0.66" fill="#C4B5FD" />
+      <circle cx="654" cy="204" r="1.0" opacity="0.44" />
+      <circle cx="596" cy="128" r="1.1" opacity="0.34" />
+      <circle cx="548" cy="34" r="1.2" opacity="0.32" />
+      <circle cx="486" cy="256" r="1.0" opacity="0.28" />
+      <circle cx="984" cy="238" r="1.1" opacity="0.52" />
+      <circle cx="892" cy="30" r="1.0" opacity="0.48" />
+    </g>
 
-    <!-- Right-side living Multimodal Cross-Attention Constellation -->
-    <g>
-      <!-- Outer rotating orbital ring -->
-      <circle cx="978" cy="190" r="118" fill="none" stroke="#38BDF8" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 6">
-        <animateTransform attributeName="transform" type="rotate" from="0 978 190" to="360 978 190" dur="72s" repeatCount="indefinite" />
-      </circle>
-      <!-- Mid counter-rotating orbital ring -->
-      <circle cx="978" cy="190" r="76" fill="none" stroke="#818CF8" stroke-opacity="0.20" stroke-width="1" stroke-dasharray="18 8 4 8">
-        <animateTransform attributeName="transform" type="rotate" from="360 978 190" to="0 978 190" dur="48s" repeatCount="indefinite" />
-      </circle>
-      <!-- Inner static halo ring -->
-      <circle cx="978" cy="190" r="36" fill="none" stroke="#F59E0B" stroke-opacity="0.26" stroke-width="1" />
+    <g fill="#E0F2FE" opacity="0.78">
+      <path d="M 752 29 L 753.2 34.8 L 759 36 L 753.2 37.2 L 752 43 L 750.8 37.2 L 745 36 L 750.8 34.8 Z" class="twinkle-a" />
+      <path d="M 1078 38 L 1079.1 42.9 L 1084 44 L 1079.1 45.1 L 1078 50 L 1076.9 45.1 L 1072 44 L 1076.9 42.9 Z" fill="#FDE68A" class="twinkle-b" />
+      <path d="M 848 246 L 849 251 L 854 252 L 849 253 L 848 258 L 847 253 L 842 252 L 847 251 Z" fill="#C4B5FD" class="twinkle-b" />
+    </g>
 
-      <!-- Constellation perimeter & cross-attention edges -->
-      <g stroke-linecap="round">
-        <line x1="864" y1="146" x2="948" y2="86" stroke="#475569" stroke-opacity="0.34" stroke-width="1" />
-        <line x1="948" y1="86" x2="1072" y2="108" stroke="#475569" stroke-opacity="0.34" stroke-width="1" />
-        <line x1="1072" y1="108" x2="1104" y2="212" stroke="#475569" stroke-opacity="0.30" stroke-width="1" />
-        <line x1="1104" y1="212" x2="1024" y2="290" stroke="#475569" stroke-opacity="0.30" stroke-width="1" />
-        <line x1="1024" y1="290" x2="884" y2="262" stroke="#475569" stroke-opacity="0.32" stroke-width="1" />
-        <line x1="884" y1="262" x2="864" y2="146" stroke="#475569" stroke-opacity="0.30" stroke-width="1" />
+    <text x="1156" y="34" text-anchor="end" fill="#64748B" class="coord-label" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.8">α Sco</text>
 
-        <path id="edge-llm" d="M 864 146 L 978 190" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.3" fill="none" />
-        <path id="edge-vlm" d="M 948 86 L 978 190" stroke="#818CF8" stroke-opacity="0.42" stroke-width="1.3" fill="none" />
-        <path id="edge-cv" d="M 1072 108 L 978 190" stroke="#F59E0B" stroke-opacity="0.44" stroke-width="1.3" fill="none" />
-        <path id="edge-eval" d="M 1104 212 L 978 190" stroke="#34D399" stroke-opacity="0.38" stroke-width="1.3" fill="none" />
-        <path id="edge-ui" d="M 884 262 L 978 190" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1.3" fill="none" />
-        <line x1="1024" y1="290" x2="978" y2="190" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1.2" />
+    <!-- Right-side Antares Orbital Centerpiece -->
+    <g class="celestial-art">
+      <g class="orbit-slow">
+        <circle cx="936" cy="142" r="126" fill="none" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 7" />
+        <g stroke="#7DD3FC" stroke-opacity="0.34" stroke-width="1.2" stroke-linecap="round">
+          <line x1="936" y1="10" x2="936" y2="20" />
+          <line x1="936" y1="264" x2="936" y2="274" />
+          <line x1="804" y1="142" x2="814" y2="142" />
+          <line x1="1058" y1="142" x2="1068" y2="142" />
+        </g>
+        <circle cx="810" cy="142" r="10" fill="#38BDF8" fill-opacity="0.16" />
+        <circle cx="810" cy="142" r="4.6" fill="#091124" stroke="#7DD3FC" stroke-width="2" />
+        <circle cx="810" cy="142" r="1.8" fill="#E0F2FE" />
       </g>
 
-      <!-- Animated signal pulses along attention edges -->
-      <circle r="2.8" fill="#7DD3FC">
-        <animateMotion dur="3.4s" repeatCount="indefinite" path="M 864 146 L 978 190" />
-        <animate attributeName="opacity" values="0;1;1;0" dur="3.4s" repeatCount="indefinite" />
-      </circle>
-      <circle r="2.6" fill="#C4B5FD">
-        <animateMotion dur="4.1s" begin="0.8s" repeatCount="indefinite" path="M 948 86 L 978 190" />
-        <animate attributeName="opacity" values="0;1;1;0" dur="4.1s" begin="0.8s" repeatCount="indefinite" />
-      </circle>
-      <circle r="2.8" fill="#FDE68A">
-        <animateMotion dur="3.8s" begin="1.5s" repeatCount="indefinite" path="M 978 190 L 1072 108" />
-        <animate attributeName="opacity" values="0;1;1;0" dur="3.8s" begin="1.5s" repeatCount="indefinite" />
-      </circle>
-      <circle r="2.6" fill="#6EE7B7">
-        <animateMotion dur="4.4s" begin="2.1s" repeatCount="indefinite" path="M 978 190 L 1104 212" />
-        <animate attributeName="opacity" values="0;1;1;0" dur="4.4s" begin="2.1s" repeatCount="indefinite" />
-      </circle>
-
-      <!-- Satellite nodes + compact mono tags -->
-      <g font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.8">
-        <circle cx="864" cy="146" r="5" fill="#0A1020" stroke="#38BDF8" stroke-width="2" />
-        <text x="850" y="149" text-anchor="end" fill="#7DD3FC">LLM</text>
-
-        <circle cx="948" cy="86" r="5" fill="#0A1020" stroke="#818CF8" stroke-width="2" />
-        <text x="948" y="73" text-anchor="middle" fill="#A5B4FC">VLM</text>
-
-        <circle cx="1072" cy="108" r="5.5" fill="#0A1020" stroke="#FBBF24" stroke-width="2" />
-        <text x="1086" y="111" fill="#FDE68A">GEN</text>
-
-        <circle cx="1104" cy="212" r="5" fill="#0A1020" stroke="#34D399" stroke-width="2" />
-        <text x="1118" y="215" fill="#6EE7B7">EVAL</text>
-
-        <circle cx="884" cy="262" r="4.5" fill="#0A1020" stroke="#818CF8" stroke-width="2" />
-        <text x="870" y="266" text-anchor="end" fill="#A5B4FC">UI</text>
-
-        <circle cx="1024" cy="290" r="4.5" fill="#0A1020" stroke="#38BDF8" stroke-width="2" />
-        <text x="1038" y="294" fill="#7DD3FC">CLI</text>
+      <g transform="rotate(-22 936 142)">
+        <ellipse cx="936" cy="142" rx="196" ry="74" fill="none" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1.2" />
+        <path d="M 756 112 A 196 74 0 0 1 1110 108" fill="none" stroke="url(#arc-cyan)" stroke-width="2.2" stroke-linecap="round" />
+        <circle cx="756" cy="112" r="11" fill="#38BDF8" fill-opacity="0.18" />
+        <circle cx="756" cy="112" r="5" fill="#0B1326" stroke="#38BDF8" stroke-width="2.2" />
+        <circle cx="756" cy="112" r="2" fill="#E0F2FE" />
       </g>
 
-      <!-- Breathing Antares Core Star -->
-      <circle cx="978" cy="190" r="18" fill="#F59E0B" fill-opacity="0.16">
-        <animate attributeName="r" values="15;23;15" dur="3.4s" repeatCount="indefinite" />
-        <animate attributeName="fill-opacity" values="0.22;0.08;0.22" dur="3.4s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="978" cy="190" r="8.5" fill="#F59E0B" />
-      <circle cx="978" cy="190" r="3.6" fill="#FEF3C7" />
+      <g transform="rotate(19 936 142)">
+        <ellipse cx="936" cy="142" rx="174" ry="86" fill="none" stroke="#818CF8" stroke-opacity="0.22" stroke-width="1.2" />
+        <path d="M 1094 176 A 174 86 0 0 1 780 180" fill="none" stroke="url(#arc-indigo)" stroke-width="2.1" stroke-linecap="round" />
+        <circle cx="1094" cy="176" r="10.5" fill="#818CF8" fill-opacity="0.20" />
+        <circle cx="1094" cy="176" r="4.8" fill="#0B1326" stroke="#A5B4FC" stroke-width="2.2" />
+        <circle cx="1094" cy="176" r="2" fill="#EEF2FF" />
+      </g>
+
+      <g transform="rotate(-5 936 142)">
+        <ellipse cx="936" cy="142" rx="138" ry="104" fill="none" stroke="#2DD4BF" stroke-opacity="0.15" stroke-width="1" stroke-dasharray="14 8 3 8" />
+        <path d="M 852 58 A 138 104 0 0 1 1054 88" fill="none" stroke="url(#arc-teal)" stroke-width="1.8" stroke-linecap="round" />
+      </g>
+
+      <g class="orbit-mid">
+        <circle cx="936" cy="142" r="78" fill="none" stroke="#818CF8" stroke-opacity="0.30" stroke-width="1.2" stroke-dasharray="22 9 4 9" />
+        <circle cx="1002" cy="100" r="9.5" fill="#34D399" fill-opacity="0.22" />
+        <circle cx="1002" cy="100" r="4.4" fill="#0B1326" stroke="#34D399" stroke-width="2" />
+        <circle cx="1002" cy="100" r="1.8" fill="#D1FAE5" />
+      </g>
+
+      <g class="orbit-fast">
+        <circle cx="936" cy="142" r="44" fill="none" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1.1" stroke-dasharray="16 12" />
+        <circle cx="936" cy="98" r="7.5" fill="#FBBF24" fill-opacity="0.24" />
+        <circle cx="936" cy="98" r="3.4" fill="#FEF3C7" />
+      </g>
+
+      <g stroke-linecap="round" stroke-width="1" opacity="0.26">
+        <line x1="936" y1="142" x2="778" y2="178" stroke="#38BDF8" />
+        <line x1="936" y1="142" x2="1086" y2="96" stroke="#F59E0B" />
+        <line x1="936" y1="142" x2="1048" y2="216" stroke="#818CF8" />
+      </g>
+
+      <g class="core-halo">
+        <circle cx="936" cy="142" r="32" fill="#F59E0B" fill-opacity="0.16" />
+        <circle cx="936" cy="142" r="20" fill="#FBBF24" fill-opacity="0.24" />
+      </g>
+      <g fill="#FEF3C7" opacity="0.82">
+        <path d="M 936 108 L 938 139.5 L 970 142 L 938 144.5 L 936 176 L 934 144.5 L 902 142 L 934 139.5 Z" />
+        <path d="M 918 124 L 936 140.4 L 954 124 L 937.6 142 L 954 160 L 936 143.6 L 918 160 L 934.4 142 Z" opacity="0.48" />
+      </g>
+      <circle cx="936" cy="142" r="10.5" fill="url(#star-core-grad)" />
+      <circle cx="936" cy="142" r="4.2" fill="#FFFBEB" />
     </g>
 
     <!-- Left-side Editorial Typography -->
-    <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="64" y="96" fill="#38BDF8" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="2.4">AI RESEARCHER · LLM &amp; MULTIMODAL ALGORITHMS</text>
+    <g>
+      <circle cx="62" cy="72" r="4.5" fill="#34D399" class="beacon" />
+      <text x="80" y="79" fill="#7DD3FC" class="t-kicker" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="600" letter-spacing="2.4">AI SYSTEMS RESEARCHER</text>
 
-      <text x="62" y="160" fill="#F8FAFC" font-size="52" font-weight="700" letter-spacing="-1.2">Ethan Pu</text>
-      <rect x="64" y="176" width="310" height="2.5" rx="1.25" fill="url(#accent-bar)" />
+      <text x="56" y="158" fill="#F8FAFC" class="t-name" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-1.6">Ethan Pu</text>
 
-      <text x="64" y="214" fill="#CBD5E1" font-size="17" font-weight="400">Large Language Models · Vision-Language Grounding · Verifiable Agentic Systems</text>
-      <text x="64" y="238" fill="#94A3B8" font-size="14.5" font-weight="400">Building local-first Agent Skills, differential verification tools &amp; generative Apple-ecosystem craft.</text>
+      <rect x="58" y="180" width="412" height="3" rx="1.5" fill="url(#accent-rule)" class="accent-bar" />
 
-      <!-- Domain pills with subtle status dots -->
-      <g font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500">
-        <rect x="64" y="266" width="150" height="32" rx="16" fill="#0F172A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.2" />
-        <circle cx="82" cy="282" r="3.5" fill="#38BDF8" />
-        <text x="95" y="286" fill="#E2E8F0">LLM Reasoning</text>
-
-        <rect x="226" y="266" width="154" height="32" rx="16" fill="#0F172A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.2" />
-        <circle cx="244" cy="282" r="3.5" fill="#818CF8" />
-        <text x="257" y="286" fill="#E2E8F0">Multimodal VLM</text>
-
-        <rect x="392" y="266" width="166" height="32" rx="16" fill="#0F172A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.2" />
-        <circle cx="410" cy="282" r="3.5" fill="#34D399" />
-        <text x="423" y="286" fill="#E2E8F0">Visual Grounding</text>
-
-        <rect x="570" y="266" width="144" height="32" rx="16" fill="#0F172A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.2" />
-        <circle cx="588" cy="282" r="3.5" fill="#F59E0B" />
-        <text x="601" y="286" fill="#E2E8F0">Agentic Eval</text>
-      </g>
+      <text x="58" y="229" fill="#E2E8F0" class="t-focus" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="35" font-weight="600" letter-spacing="-0.4">Coding Agent Reliability</text>
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="1199" height="339" rx="20" fill="none" stroke="#1E293B" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="18" fill="none" stroke="#1E293B" stroke-width="1" />
 </svg>

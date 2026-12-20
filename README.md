@@ -1,4 +1,8 @@
-# Ethan Pu
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Ethan Pu — AI Systems Researcher focused on Coding Agent Reliability" src="./assets/banner-light.svg" width="100%" />
+</picture>
 
 I’m an AI systems researcher focused on **coding agent reliability**. I build tools to catch failures that look like success. I also run [reproducible experiments](https://github.com/antares-ethan/antares-lab) on efficient inference for language and multimodal models.
 
@@ -18,6 +22,12 @@ npx --yes turndrill@0.1.1 demo
 
 <a href="https://antares-ethan.github.io/turndrill/"><img src="https://raw.githubusercontent.com/antares-ethan/turndrill/main/docs/turn-check.gif" alt="A failed turn appears as completed in the faulty client. The healthy client reports failed, then completes the next turn." width="560" /></a><br />
 <sub>Faulty and healthy sample clients checked against the same synthetic failed turn. The faulty client reports completion, while the healthy client reports the failure and completes the next turn.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
+  <img alt="Research map showing parallel tracks for Coding Agent Reliability (TurnDrill, DiffSeed, PatchTidy) and Model Experiments (Antares Lab)" src="./assets/architecture-light.svg" width="100%" />
+</picture>
 
 ## Checking code changes
 
