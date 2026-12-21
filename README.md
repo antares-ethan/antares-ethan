@@ -56,22 +56,25 @@ In [`vercel-labs/skills#3109`](https://github.com/vercel-labs/skills/pull/3109) 
 
 ## Reproducible model optimization
 
-<a href="https://github.com/antares-ethan/antares-lab"><strong>Antares Lab</strong></a> (<code>v0.3</code> snapshot) &nbsp;
+<a href="https://github.com/antares-ethan/antares-lab"><strong>Antares Lab</strong></a> (<code>v0.4</code> snapshot) &nbsp;
 <a href="https://github.com/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/PyTorch-CUDA_%7C_MPS_%7C_CPU-2563EB?style=flat-square" alt="PyTorch CUDA MPS CPU" /></a>
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md"><img src="https://img.shields.io/badge/NSA_%C3%97_Sink--KIVI-18.2%C3%97_Decode_BW-0284C7?style=flat-square" alt="Native Sparse Attention x Sink-KIVI" /></a>
-<a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md"><img src="https://img.shields.io/badge/Rec--Agent-RQ--VAE_%2B_Trie_%2B_GRPO-4F46E5?style=flat-square" alt="Generative Rec Agent" /></a>
+<a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md"><img src="https://img.shields.io/badge/Rec--Agent-1M_CSR_Trie_%2B_Sink--KIVI_%2B_GRPO-4F46E5?style=flat-square" alt="Generative Rec Agent" /></a>
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-1E293B?style=flat-square" alt="MIT License" /></a>
 
-In [Antares Lab](https://github.com/antares-ethan/antares-lab), I test how sparse attention, KV cache quantization, and visual token pruning affect inference speed and accuracy. The lab also covers RL post-training and generative recommendation.
+In [Antares Lab](https://github.com/antares-ethan/antares-lab), I test how sparse attention, KV cache quantization, and visual token pruning affect inference speed and accuracy. The lab also covers RL post-training and million-scale generative recommendation.
 
-The `v0.3` snapshot includes 134 verified tests and bilingual architecture blueprints for [Native Sparse Attention](https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md) and [Generative Rec-Agent](https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md).
+The `v0.4` snapshot includes 175 verified tests, bilingual architecture blueprints for [Native Sparse Attention](https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md) and [Generative Rec-Agent](https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md), a 1M-SID compressed CSR/Bitset Prefix-Trie (`25.69 MiB`, `49.6×` smaller than pointer Trie), long-history `rec_agent × Sink-KIVI` serving (`5.90×` decode speedup, `3.08×–4.95×` KV compression), and ETEGRec alternating alignment.
 
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/sparse_attention_frontier.png" alt="Antares Lab Native Sparse Attention Scaling, NIAH Block-Boundary Retrieval and Joint NSA x Sink-KIVI Co-Design Frontier" width="100%" /></a><br />
-<sub><strong>Native Sparse Attention (NSA) × Sink-KIVI (v0.3 snapshot)</strong> — 3.92× batched decode speedup at S=4096 (5.34× active KV sparsity), 94.4% NIAH recall (+38.9 pp on block-boundary straddles vs Block Top-K), and 18.21× effective decode KV bandwidth reduction at G=64=l' (up to 31.36× at 2-bit).</sub>
+<sub><strong>Native Sparse Attention (NSA) × Sink-KIVI</strong> — 3.92× batched decode speedup at S=4096 (5.34× active KV sparsity), 94.4% NIAH recall (+38.9 pp on block-boundary straddles vs Block Top-K), and 18.21× effective decode KV bandwidth reduction at G=64=l' (up to 31.36× at 2-bit).</sub>
 
 <details>
-  <summary><strong>More v0.3 experiment figures and metrics (Rec-Agent, Sink-KIVI × DivMerge)</strong></summary>
+  <summary><strong>More v0.4 experiment figures and metrics (1M CSR Trie × Sink-KIVI × ETEGRec, Rec-Agent GRPO, DivMerge)</strong></summary>
   <br />
+  <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/rec_agent_scale_codesign.png" alt="Antares Lab v0.4 Rec-Agent Scale Co-Design: 1M CSR/Bitset Trie, Long-History Sink-KIVI Serving, and ETEGRec Alignment" width="100%" /></a><br />
+  <sub><strong>Rec-Agent Scale Co-Design (v0.4)</strong> — 1M-SID CSR/Bitset Trie in 25.69 MiB (26.9 B/item, 43.5 ms build, 5.6 ms 50K OOS toggle), 5.90× decode speedup &amp; 3.08×–4.95× KV compression at S=2048 via Sink-KIVI (6.7× lower 2-bit L2 error vs naive), and ETEGRec alternating alignment (0.3497 NDCG@10 with 100% compliance).</sub>
+  <br /><br />
   <table>
     <tr>
       <td width="50%" valign="top">
@@ -84,7 +87,7 @@ The `v0.3` snapshot includes 134 verified tests and bilingual architecture bluep
       </td>
     </tr>
   </table>
-  <p><sub>All numbers above reflect the documented <code>v0.3</code> experimental snapshot on <code>antares-lab</code>. Newer development commits on <code>main</code> may extend beyond this snapshot.</sub></p>
+  <p><sub>All numbers above reflect the documented <code>v0.4</code> experimental snapshot on <code>antares-lab</code>. Newer development commits on <code>main</code> may extend beyond this snapshot.</sub></p>
 </details>
 
 ## More local-first tools and agent skills
