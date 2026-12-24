@@ -1,10 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Ethan Pu — Founder of Oltan · AI Systems Researcher focused on Coding Agent Reliability" src="./assets/banner-light.svg" width="100%" />
+  <img alt="Ethan Pu — Creator of Oltan · AI Systems Researcher focused on Coding Agent Reliability" src="./assets/banner-light.svg" width="100%" />
 </picture>
 
-**Founder of Oltan** — building local-first software *crafted for the AI era* (*with AI on board, you stay at the helm*).
+**Creator of Oltan** — building local-first software *crafted for the AI era* (*with AI on board, you stay at the helm*).
 
 I’m also an AI systems researcher focused on **coding agent reliability**. I build open-source tools to catch failures that look like success, and run [reproducible experiments](https://github.com/antares-ethan/antares-lab) on efficient inference for language and multimodal models.
 

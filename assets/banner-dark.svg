@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="banner-dark-title banner-dark-desc">
-  <title id="banner-dark-title">Ethan Pu — Founder of Oltan · AI Systems Researcher focused on Coding Agent Reliability</title>
-  <desc id="banner-dark-desc">Dark theme header graphic for Ethan Pu, Founder of Oltan and AI Systems Researcher working on Coding Agent Reliability, paired with an amber Antares star core surrounded by layered blue, indigo, and cyan orbital tracks and glowing tracking nodes.</desc>
+  <title id="banner-dark-title">Ethan Pu — Creator of Oltan · AI Systems Researcher focused on Coding Agent Reliability</title>
+  <desc id="banner-dark-desc">Dark theme header graphic for Ethan Pu, Creator of Oltan and AI Systems Researcher working on Coding Agent Reliability, paired with an amber Antares star core surrounded by layered blue, indigo, and cyan orbital tracks and glowing tracking nodes.</desc>
 
   <defs>
     <style>
@@ -289,7 +289,7 @@
     <!-- Left-side Editorial Typography -->
     <g>
       <circle cx="62" cy="72" r="4.5" fill="#34D399" class="beacon" />
-      <text x="80" y="79" fill="#7DD3FC" class="t-kicker" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="20" font-weight="600" letter-spacing="2.0">FOUNDER OF OLTAN · AI SYSTEMS</text>
+      <text x="80" y="79" fill="#7DD3FC" class="t-kicker" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="20" font-weight="600" letter-spacing="2.0">CREATOR OF OLTAN · AI SYSTEMS</text>
 
       <text x="56" y="158" fill="#F8FAFC" class="t-name" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-1.6">Ethan Pu</text>
 
