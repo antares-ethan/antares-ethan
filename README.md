@@ -121,6 +121,7 @@ Peer-reviewed research published as **Yuchun Pu** on explainable deep learning, 
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/self-speculative-tts.md"><img src="https://img.shields.io/badge/SpecTTS-1.93%C3%97_Self--Spec_%C3%97_PRM-0F766E?style=flat-square" alt="SpecTTS Layer-Skip Self-Speculative x PRM" /></a>
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md"><img src="https://img.shields.io/badge/NSA_%C3%97_Sink--KIVI-18.2%C3%97_Decode_BW-0284C7?style=flat-square" alt="Native Sparse Attention x Sink-KIVI" /></a>
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md"><img src="https://img.shields.io/badge/Rec--Agent-1M_CSR_Trie_%2B_Sink--KIVI_%2B_GRPO-4F46E5?style=flat-square" alt="Generative Rec Agent" /></a>
+<a href="https://skills.sh/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/skills.sh-4F46E5?style=flat-square" alt="Antares Lab on skills.sh" /></a>
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-1E293B?style=flat-square" alt="MIT License" /></a>
 
 In [Antares Lab](https://github.com/antares-ethan/antares-lab), I test how self-speculative decoding, test-time compute scaling, sparse attention, KV cache quantization, and visual token pruning affect inference speed and accuracy. The lab also covers RL post-training and million-scale generative recommendation.
@@ -167,7 +168,7 @@ MIT-licensed tools and Agent Skills built around browser replays, shrunk counter
 | [**WhichByte**](https://github.com/antares-ethan/whichbyte) <sub>`v0.1.0`</sub> | Binary / Reverse | Find numeric fields in binary files by example, test new files, and export a Python or JS reader. | [Demo](https://antares-ethan.github.io/whichbyte/) |
 | [**TweenPrint**](https://github.com/antares-ethan/tweenprint) | Python · CV · CSS | Measure UI motion from a local screen recording and reconstruct editable CSS keyframes side by side. | [Demo](https://antares-ethan.github.io/tweenprint/) · [skills.sh](https://skills.sh/antares-ethan/tweenprint) · [Agensi](https://www.agensi.io/creators/ethan-pu) |
 | [**ClickMend**](https://github.com/antares-ethan/clickmend) | Python · VLM | Ground a stale tutorial step against your current screenshot to locate moved controls or access gates. | [Demo](https://antares-ethan.github.io/clickmend/) · [skills.sh](https://skills.sh/antares-ethan/clickmend) · [Agensi](https://www.agensi.io/skills/clickmend-fix-outdated-tutorials-with-screenshots) |
-| [**Pullplug**](https://github.com/antares-ethan/pullplug) | TS · Playwright | Cut off one external origin at a time in local Chromium and inspect visual and interactive regressions. | [Demo](https://antares-ethan.github.io/pullplug/) · [Release](https://github.com/antares-ethan/pullplug/releases/tag/v0.1.0) |
+| [**Pullplug**](https://github.com/antares-ethan/pullplug) | TS · Playwright | Cut off one external origin at a time in local Chromium and inspect visual and interactive regressions. | [Demo](https://antares-ethan.github.io/pullplug/) · [skills.sh](https://skills.sh/antares-ethan/pullplug) · [Release](https://github.com/antares-ethan/pullplug/releases/tag/v0.1.0) |
 
 <details>
   <summary><strong>Animated demos &amp; one-line installs (WhichByte, TweenPrint, ClickMend, Pullplug, Codex / Claude Code skills)</strong></summary>
@@ -197,6 +198,7 @@ MIT-licensed tools and Agent Skills built around browser replays, shrunk counter
       <td width="50%" valign="top">
         <a href="https://github.com/antares-ethan/pullplug"><strong>Pullplug</strong></a><br />
         <a href="https://antares-ethan.github.io/pullplug/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="Pullplug Live Demo" /></a>
+        <a href="https://skills.sh/antares-ethan/pullplug"><img src="https://img.shields.io/badge/skills.sh-4F46E5?style=flat-square" alt="Pullplug on skills.sh" /></a>
         <img src="https://img.shields.io/badge/Zero_Cloud_CLI-334155?style=flat-square" alt="Zero Cloud CLI" /><br />
         <a href="https://antares-ethan.github.io/pullplug/"><img src="https://raw.githubusercontent.com/antares-ethan/pullplug/main/docs/demo.gif" alt="Pullplug dependency fault-injection demo" width="100%" /></a>
       </td>
@@ -209,7 +211,9 @@ MIT-licensed tools and Agent Skills built around browser replays, shrunk counter
 npx skills add antares-ethan/diffseed --skill diffseed
 npx skills add antares-ethan/tweenprint --skill tweenprint
 npx skills add antares-ethan/clickmend --skill clickmend
-npx skills add antares-ethan/patchtidy --skill patchtidy</code></pre>
+npx skills add antares-ethan/patchtidy --skill patchtidy
+npx skills add antares-ethan/pullplug --skill pullplug
+npx skills add antares-ethan/antares-lab --skill antares-lab</code></pre>
 
   <h3>Try Pullplug locally (no global install)</h3>
 
