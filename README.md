@@ -1,14 +1,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Ethan Pu — Creator of Oltan · AI Systems Researcher focused on Coding Agent Reliability" src="./assets/banner-light.svg" width="100%" />
+  <img alt="Ethan Pu (Yuchun Pu) — Creator of Oltan · AI Systems Researcher focused on Coding Agent Reliability" src="./assets/banner-light.svg" width="100%" />
 </picture>
 
-**Creator of Oltan** — building local-first software *crafted for the AI era* (*with AI on board, you stay at the helm*).
+**Ethan Pu (`Yuchun Pu`)** — **Creator of Oltan**, building local-first software *crafted for the AI era* (*with AI on board, you stay at the helm*).
 
-I’m also an AI systems researcher focused on **coding agent reliability**. I build open-source tools to catch failures that look like success, and run [reproducible experiments](https://github.com/antares-ethan/antares-lab) on efficient inference for language and multimodal models.
+I’m an AI systems researcher working on **coding agent reliability**, **efficient model inference**, and **robustness under distribution shift**. From peer-reviewed open-set anomaly detection and explainable deep learning to open-source verification harnesses, my work focuses on catching failures that look like success.
 
-## When a coding agent fails, does the client notice?
+<sub><a href="#coding-agent-reliability">Coding Agent Reliability</a> · <a href="#selected-publications">Selected Publications</a> · <a href="#antares-lab">Antares Lab</a> · <a href="#more-local-first-tools">More Local-First Tools</a> · <a href="https://x.com/antares_ethan">X (@antares_ethan)</a></sub>
+
+## Coding Agent Reliability
+
+### When a coding agent fails, does the client notice?
 
 In one [TurnDrill](https://github.com/antares-ethan/turndrill) replay, the agent’s final event says `failed`. An older version of `codex-acp` replies with `end_turn`, signaling success. The fixed version reports the error (`-32603`).
 
@@ -20,7 +24,7 @@ The demo runs six synthetic Codex app-server traces against a bundled sample cli
 npx --yes turndrill@0.1.1 demo
 ```
 
-[GitHub](https://github.com/antares-ethan/turndrill) · [npm 0.1.1](https://www.npmjs.com/package/turndrill) · [Release v0.1.1](https://github.com/antares-ethan/turndrill/releases/tag/v0.1.1) · [Matrix preview](https://raw.githubusercontent.com/antares-ethan/turndrill/main/docs/preview.png)
+[GitHub](https://github.com/antares-ethan/turndrill) · [npm 0.1.1](https://www.npmjs.com/package/turndrill) · [skills.sh](https://skills.sh/antares-ethan/turndrill) · [Release v0.1.1](https://github.com/antares-ethan/turndrill/releases/tag/v0.1.1) · [Matrix preview](https://raw.githubusercontent.com/antares-ethan/turndrill/main/docs/preview.png)
 
 <a href="https://antares-ethan.github.io/turndrill/"><img src="https://raw.githubusercontent.com/antares-ethan/turndrill/main/docs/turn-check.gif" alt="A failed turn appears as completed in the faulty client. The healthy client reports failed, then completes the next turn." width="560" /></a><br />
 <sub>Faulty and healthy sample clients checked against the same synthetic failed turn. The faulty client reports completion, while the healthy client reports the failure and completes the next turn.</sub>
@@ -31,7 +35,7 @@ npx --yes turndrill@0.1.1 demo
   <img alt="Research map showing parallel tracks for Coding Agent Reliability (TurnDrill, DiffSeed, PatchTidy) and Model Experiments (Antares Lab)" src="./assets/architecture-light.svg" width="100%" />
 </picture>
 
-## Checking code changes
+### Checking code changes
 
 <table>
   <tr>
@@ -46,7 +50,8 @@ npx --yes turndrill@0.1.1 demo
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/antares-ethan/patchtidy"><strong>PatchTidy</strong></a> &nbsp; <a href="https://github.com/antares-ethan/patchtidy/releases/tag/v0.1.0"><sub>v0.1.0</sub></a><br />
-      <a href="https://antares-ethan.github.io/patchtidy/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="PatchTidy Live Demo" /></a><br />
+      <a href="https://antares-ethan.github.io/patchtidy/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="PatchTidy Live Demo" /></a>
+      <a href="https://skills.sh/antares-ethan/patchtidy"><img src="https://img.shields.io/badge/skills.sh-4F46E5?style=flat-square" alt="PatchTidy on skills.sh" /></a><br />
       <sub>Two tests pass locally while one fails on the staged change. This Agent Skill checks the staged patch you intend to ship and verifies small fixes when asked.</sub><br /><br />
       <a href="https://antares-ethan.github.io/patchtidy/"><img src="https://raw.githubusercontent.com/antares-ethan/patchtidy/v0.1.0/docs/patchtidy.gif" alt="PatchTidy compares three snapshots. Only the staged change includes the end day." width="100%" /></a><br />
       <sub><a href="https://antares-ethan.github.io/patchtidy/">Find the extra day →</a> · <a href="https://github.com/antares-ethan/patchtidy/blob/v0.1.0/EXAMPLES.md">Worked examples</a></sub>
@@ -54,11 +59,62 @@ npx --yes turndrill@0.1.1 demo
   </tr>
 </table>
 
-**Merged upstream contributions:**
+### Merged upstream contributions
+
 - [`stablyai/orca#68672`](https://github.com/stablyai/orca/pull/68672) — hardened terminal session resume detection across subshells, brace groups, shell negation, and `sudo` value flags.
 - [`vercel-labs/skills#3109`](https://github.com/vercel-labs/skills/pull/3109) — prevented a GitHub visibility check from firing when users opt out of telemetry.
 
-## Reproducible model optimization
+## Selected Publications
+
+Peer-reviewed research published as **Yuchun Pu** on explainable deep learning, open-set anomaly detection, and representation learning under distribution shift.
+
+<table>
+  <tr>
+    <td width="24%" valign="top">
+      <img src="https://img.shields.io/badge/2025-1E293B?style=flat-square" alt="2025" /><br />
+      <img src="https://img.shields.io/badge/npj_Climate_%26_Atmos._Sci.-0369A1?style=flat-square" alt="npj Climate and Atmospheric Science" /><br />
+      <sub>Nature Portfolio</sub>
+    </td>
+    <td width="76%" valign="top">
+      <strong>Toward long-range ENSO prediction with an explainable deep learning model</strong><br />
+      <sub>Qi Chen, Yinghao Cui, Guobin Hong, Karumuri Ashok, <strong>Yuchun Pu</strong>, Xiaogu Zheng, Xuanze Zhang, Wei Zhong, Peng Zhan, Zhonglei Wang</sub><br />
+      <sub><em>npj Climate and Atmospheric Science</em>, Vol. 8, Art. 259 (2025)</sub><br />
+      <sub>Introduced CTEFNet (CNN + Transformer) for multivariate climate forecasting up to 20-month lead times, mitigating the spring predictability barrier with gradient-based physical precursor attribution.</sub><br />
+      <sub><a href="https://doi.org/10.1038/s41612-025-01159-w">DOI</a> · <a href="https://arxiv.org/abs/2503.19502">arXiv:2503.19502</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top">
+      <img src="https://img.shields.io/badge/2022-1E293B?style=flat-square" alt="2022" /><br />
+      <img src="https://img.shields.io/badge/ICES_J._Marine_Sci.-4F46E5?style=flat-square" alt="ICES Journal of Marine Science" /><br />
+      <sub>Oxford Academic</sub>
+    </td>
+    <td width="76%" valign="top">
+      <strong>Contrastive learning-based image retrieval for automatic recognition of <em>in situ</em> marine plankton images</strong><br />
+      <sub>Zhenyu Yang, Jianping Li, Tao Chen, <strong>Yuchun Pu</strong>, Zhenghui Feng</sub><br />
+      <sub><em>ICES Journal of Marine Science</em>, Vol. 79(10), pp. 2643–2655 (2022)</sub><br />
+      <sub>Formulated <em>in situ</em> underwater recognition as supervised contrastive image retrieval (IsPlanktonIR), improving robustness to dataset shift, long-tailed imbalance, and open-set taxa.</sub><br />
+      <sub><a href="https://doi.org/10.1093/icesjms/fsac198">DOI</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top">
+      <img src="https://img.shields.io/badge/2021-1E293B?style=flat-square" alt="2021" /><br />
+      <img src="https://img.shields.io/badge/ICCVW-059669?style=flat-square" alt="IEEE/CVF ICCV Workshops" />
+      <img src="https://img.shields.io/badge/First_Author-D97706?style=flat-square" alt="First Author" /><br />
+      <sub>IEEE/CVF Workshop</sub>
+    </td>
+    <td width="76%" valign="top">
+      <strong>Anomaly Detection for In situ Marine Plankton Images</strong><br />
+      <sub><strong>Yuchun Pu</strong>, Zhenghui Feng, Zhonglei Wang, Zhenyu Yang, Jianping Li</sub><br />
+      <sub><em>Proc. IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)</em>, pp. 3654–3664 (2021)</sub><br />
+      <sub>Proposed a two-stage open-set anomaly detection pipeline and specialized pre-training loss to separate unseen anomalies while preserving normal-class recognition accuracy.</sub><br />
+      <sub><a href="https://doi.org/10.1109/ICCVW54120.2021.00409">DOI</a> · <a href="https://openaccess.thecvf.com/content/ICCV2021W/CVIO/html/Pu_Anomaly_Detection_for_In_Situ_Marine_Plankton_Images_ICCV_2021_paper.html">CVF Open Access</a></sub>
+    </td>
+  </tr>
+</table>
+
+## Antares Lab
 
 <a href="https://github.com/antares-ethan/antares-lab"><strong>Antares Lab</strong></a> (<code>v0.5</code> snapshot) &nbsp;
 <a href="https://github.com/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/PyTorch-CUDA_%7C_MPS_%7C_CPU-2563EB?style=flat-square" alt="PyTorch CUDA MPS CPU" /></a>
@@ -102,73 +158,67 @@ The `v0.5` snapshot includes **207 verified tests**, bilingual architecture blue
   <p><sub>All numbers above reflect the documented <code>v0.5</code> experimental snapshot on <code>antares-lab</code>. Newer development commits on <code>main</code> may extend beyond this snapshot.</sub></p>
 </details>
 
-## More local-first tools and agent skills
+## More Local-First Tools
 
-MIT-licensed tools built around browser replays, shrunk counterexamples, and self-contained offline reports.
+MIT-licensed tools and Agent Skills built around browser replays, shrunk counterexamples, and self-contained offline reports.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/antares-ethan/whichbyte"><strong>WhichByte</strong></a> &nbsp; <a href="https://github.com/antares-ethan/whichbyte/releases/tag/v0.1.0"><sub>v0.1.0</sub></a><br />
-      <a href="https://antares-ethan.github.io/whichbyte/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="WhichByte Live Demo" /></a><br />
-      <sub>Find numeric fields in binary files by example. Test a new file, then export a Python or JavaScript reader.</sub><br /><br />
-      <a href="https://antares-ethan.github.io/whichbyte/"><img src="https://raw.githubusercontent.com/antares-ethan/whichbyte/v0.1.0/assets/whichbyte.gif" alt="Two square PNGs match at two offsets. A rectangle reveals which offset reads width and which reads height." width="100%" /></a><br />
-      <sub><a href="https://antares-ethan.github.io/whichbyte/">Which bytes store a PNG’s width? →</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/antares-ethan/tweenprint"><strong>TweenPrint</strong></a><br />
-      <a href="https://antares-ethan.github.io/tweenprint/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="TweenPrint Live Demo" /></a>
-      <a href="https://skills.sh/antares-ethan/tweenprint"><img src="https://img.shields.io/badge/skills.sh-4F46E5?style=flat-square" alt="TweenPrint on skills.sh" /></a>
-      <a href="https://www.agensi.io/creators/ethan-pu"><img src="https://img.shields.io/badge/Agensi-059669?style=flat-square" alt="TweenPrint on Agensi" /></a>
-      <img src="https://img.shields.io/badge/Python_%C2%B7_CV_%C2%B7_CSS-1E293B?style=flat-square" alt="Python CV CSS" /><br />
-      <sub>Measure UI motion from a local screen recording and reconstruct editable CSS keyframes with a scrubbable side-by-side replay.</sub><br /><br />
-      <a href="https://antares-ethan.github.io/tweenprint/"><img src="https://raw.githubusercontent.com/antares-ethan/tweenprint/main/docs/demo-en.gif" alt="TweenPrint motion reconstruction demo" width="100%" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/antares-ethan/clickmend"><strong>ClickMend</strong></a><br />
-      <a href="https://antares-ethan.github.io/clickmend/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="ClickMend Live Demo" /></a>
-      <a href="https://skills.sh/antares-ethan/clickmend"><img src="https://img.shields.io/badge/skills.sh-4F46E5?style=flat-square" alt="ClickMend on skills.sh" /></a>
-      <a href="https://www.agensi.io/skills/clickmend-fix-outdated-tutorials-with-screenshots"><img src="https://img.shields.io/badge/Agensi-059669?style=flat-square" alt="ClickMend on Agensi" /></a>
-      <img src="https://img.shields.io/badge/Python_%C2%B7_VLM-1E293B?style=flat-square" alt="Python VLM" /><br />
-      <sub>Ground a stale tutorial step against your current screenshot to pinpoint the moved control, explain access gates, or ask for the missing view.</sub><br /><br />
-      <a href="https://antares-ethan.github.io/clickmend/"><img src="https://raw.githubusercontent.com/antares-ethan/clickmend/main/docs/clickmend-en.gif" alt="ClickMend multimodal tutorial grounding demo" width="100%" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/antares-ethan/pullplug"><strong>Pullplug</strong></a><br />
-      <a href="https://antares-ethan.github.io/pullplug/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="Pullplug Live Demo" /></a>
-      <img src="https://img.shields.io/badge/TypeScript_%C2%B7_Playwright-1E293B?style=flat-square" alt="TypeScript Playwright" />
-      <img src="https://img.shields.io/badge/Zero_Cloud_CLI-334155?style=flat-square" alt="Zero Cloud CLI" /><br />
-      <sub>Cut off one external origin at a time in local Chromium and inspect visual and interactive regressions side by side.</sub><br /><br />
-      <a href="https://antares-ethan.github.io/pullplug/"><img src="https://raw.githubusercontent.com/antares-ethan/pullplug/main/docs/demo.gif" alt="Pullplug dependency fault-injection demo" width="100%" /></a>
-    </td>
-  </tr>
-</table>
+| Tool | Stack | What it does | Links |
+| :--- | :--- | :--- | :--- |
+| [**WhichByte**](https://github.com/antares-ethan/whichbyte) <sub>`v0.1.0`</sub> | Binary / Reverse | Find numeric fields in binary files by example, test new files, and export a Python or JS reader. | [Demo](https://antares-ethan.github.io/whichbyte/) |
+| [**TweenPrint**](https://github.com/antares-ethan/tweenprint) | Python · CV · CSS | Measure UI motion from a local screen recording and reconstruct editable CSS keyframes side by side. | [Demo](https://antares-ethan.github.io/tweenprint/) · [skills.sh](https://skills.sh/antares-ethan/tweenprint) · [Agensi](https://www.agensi.io/creators/ethan-pu) |
+| [**ClickMend**](https://github.com/antares-ethan/clickmend) | Python · VLM | Ground a stale tutorial step against your current screenshot to locate moved controls or access gates. | [Demo](https://antares-ethan.github.io/clickmend/) · [skills.sh](https://skills.sh/antares-ethan/clickmend) · [Agensi](https://www.agensi.io/skills/clickmend-fix-outdated-tutorials-with-screenshots) |
+| [**Pullplug**](https://github.com/antares-ethan/pullplug) | TS · Playwright | Cut off one external origin at a time in local Chromium and inspect visual and interactive regressions. | [Demo](https://antares-ethan.github.io/pullplug/) · [Release](https://github.com/antares-ethan/pullplug/releases/tag/v0.1.0) |
 
-### Install into Codex or Claude Code
+<details>
+  <summary><strong>Animated demos &amp; one-line installs (WhichByte, TweenPrint, ClickMend, Pullplug, Codex / Claude Code skills)</strong></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/antares-ethan/whichbyte"><strong>WhichByte</strong></a> &nbsp; <a href="https://github.com/antares-ethan/whichbyte/releases/tag/v0.1.0"><sub>v0.1.0</sub></a><br />
+        <a href="https://antares-ethan.github.io/whichbyte/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="WhichByte Live Demo" /></a><br />
+        <a href="https://antares-ethan.github.io/whichbyte/"><img src="https://raw.githubusercontent.com/antares-ethan/whichbyte/v0.1.0/assets/whichbyte.gif" alt="Two square PNGs match at two offsets. A rectangle reveals which offset reads width and which reads height." width="100%" /></a><br />
+        <sub><a href="https://antares-ethan.github.io/whichbyte/">Which bytes store a PNG’s width? →</a></sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/antares-ethan/tweenprint"><strong>TweenPrint</strong></a><br />
+        <a href="https://antares-ethan.github.io/tweenprint/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="TweenPrint Live Demo" /></a>
+        <a href="https://skills.sh/antares-ethan/tweenprint"><img src="https://img.shields.io/badge/skills.sh-4F46E5?style=flat-square" alt="TweenPrint on skills.sh" /></a><br />
+        <a href="https://antares-ethan.github.io/tweenprint/"><img src="https://raw.githubusercontent.com/antares-ethan/tweenprint/main/docs/demo-en.gif" alt="TweenPrint motion reconstruction demo" width="100%" /></a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/antares-ethan/clickmend"><strong>ClickMend</strong></a><br />
+        <a href="https://antares-ethan.github.io/clickmend/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="ClickMend Live Demo" /></a>
+        <a href="https://skills.sh/antares-ethan/clickmend"><img src="https://img.shields.io/badge/skills.sh-4F46E5?style=flat-square" alt="ClickMend on skills.sh" /></a><br />
+        <a href="https://antares-ethan.github.io/clickmend/"><img src="https://raw.githubusercontent.com/antares-ethan/clickmend/main/docs/clickmend-en.gif" alt="ClickMend multimodal tutorial grounding demo" width="100%" /></a>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/antares-ethan/pullplug"><strong>Pullplug</strong></a><br />
+        <a href="https://antares-ethan.github.io/pullplug/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square" alt="Pullplug Live Demo" /></a>
+        <img src="https://img.shields.io/badge/Zero_Cloud_CLI-334155?style=flat-square" alt="Zero Cloud CLI" /><br />
+        <a href="https://antares-ethan.github.io/pullplug/"><img src="https://raw.githubusercontent.com/antares-ethan/pullplug/main/docs/demo.gif" alt="Pullplug dependency fault-injection demo" width="100%" /></a>
+      </td>
+    </tr>
+  </table>
 
-```sh
+  <h3>Install into Codex or Claude Code</h3>
+
+  <pre><code>npx skills add antares-ethan/turndrill --skill turndrill
 npx skills add antares-ethan/diffseed --skill diffseed
 npx skills add antares-ethan/tweenprint --skill tweenprint
 npx skills add antares-ethan/clickmend --skill clickmend
-npx skills add antares-ethan/patchtidy --skill patchtidy
-```
+npx skills add antares-ethan/patchtidy --skill patchtidy</code></pre>
 
-Find selected skills on [skills.sh](https://skills.sh/antares-ethan/diffseed) and [Agensi](https://www.agensi.io/creators/ethan-pu).
+  <h3>Try Pullplug locally (no global install)</h3>
 
-<details>
-  <summary><strong>Try Pullplug locally in one command (no global install)</strong></summary>
-
-```sh
-npx --yes https://github.com/antares-ethan/pullplug/releases/download/v0.1.0/pullplug-0.1.0.tgz demo
-```
-
+  <pre><code>npx --yes https://github.com/antares-ethan/pullplug/releases/download/v0.1.0/pullplug-0.1.0.tgz demo</code></pre>
 </details>
 
-## Other public projects
+### Other public projects
 
-- [**FrameDrop**](https://framedrop.cc) — Multi-device Apple wallpaper editions, native macOS `.heic` dynamic wallpapers, [Lock Screen Safe-Zone Lab](https://framedrop.cc/check/), and [iOS Shortcuts](https://framedrop.cc/shortcuts/), alongside [**FrameDrop Studio**](https://studio.framedrop.cc) for automated device mockups and print packaging.
+<sub><a href="https://framedrop.cc">FrameDrop</a> — Curated wallpaper editions, browser-local macOS <code>.heic</code> dynamic wallpapers, and <a href="https://studio.framedrop.cc">FrameDrop Studio</a>.</sub>
 
 Follow updates on [X (@antares_ethan)](https://x.com/antares_ethan).
 
