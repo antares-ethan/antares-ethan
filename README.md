@@ -54,7 +54,9 @@ npx --yes turndrill@0.1.1 demo
   </tr>
 </table>
 
-In [`vercel-labs/skills#3109`](https://github.com/vercel-labs/skills/pull/3109) (merged), I fixed a bug that triggered a GitHub visibility check even when users opted out of telemetry.
+**Merged upstream contributions:**
+- [`stablyai/orca#68672`](https://github.com/stablyai/orca/pull/68672) — hardened terminal session resume detection across subshells, brace groups, shell negation, and `sudo` value flags.
+- [`vercel-labs/skills#3109`](https://github.com/vercel-labs/skills/pull/3109) — prevented a GitHub visibility check from firing when users opt out of telemetry.
 
 ## Reproducible model optimization
 
