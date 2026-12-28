@@ -116,39 +116,40 @@ Peer-reviewed research published as **Yuchun Pu** on explainable deep learning, 
 
 ## Antares Lab
 
-<a href="https://github.com/antares-ethan/antares-lab"><strong>Antares Lab</strong></a> (<code>v0.5</code> snapshot) &nbsp;
+<a href="https://github.com/antares-ethan/antares-lab"><strong>Antares Lab</strong></a> (<code>v0.6</code> snapshot) &nbsp;
 <a href="https://github.com/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/PyTorch-CUDA_%7C_MPS_%7C_CPU-2563EB?style=flat-square" alt="PyTorch CUDA MPS CPU" /></a>
+<a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/dynamic-progressive-vlm-pruning.md"><img src="https://img.shields.io/badge/Dynamic_VLM-6.2%C3%97--11.2%C3%97_KV_%7C_1.83%C3%97_TTFT-4F46E5?style=flat-square" alt="Dynamic Multi-Slice & Cross-Layer Progressive VLM Pruning" /></a>
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/self-speculative-tts.md"><img src="https://img.shields.io/badge/SpecTTS-1.93%C3%97_Self--Spec_%C3%97_PRM-0F766E?style=flat-square" alt="SpecTTS Layer-Skip Self-Speculative x PRM" /></a>
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md"><img src="https://img.shields.io/badge/NSA_%C3%97_Sink--KIVI-18.2%C3%97_Decode_BW-0284C7?style=flat-square" alt="Native Sparse Attention x Sink-KIVI" /></a>
-<a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md"><img src="https://img.shields.io/badge/Rec--Agent-1M_CSR_Trie_%2B_Sink--KIVI_%2B_GRPO-4F46E5?style=flat-square" alt="Generative Rec Agent" /></a>
+<a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md"><img src="https://img.shields.io/badge/Rec--Agent-1M_CSR_Trie_%2B_Sink--KIVI_%2B_GRPO-6366F1?style=flat-square" alt="Generative Rec Agent" /></a>
 <a href="https://skills.sh/antares-ethan/antares-lab"><img src="https://img.shields.io/badge/skills.sh-4F46E5?style=flat-square" alt="Antares Lab on skills.sh" /></a>
 <a href="https://github.com/antares-ethan/antares-lab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-1E293B?style=flat-square" alt="MIT License" /></a>
 
-In [Antares Lab](https://github.com/antares-ethan/antares-lab), I test how self-speculative decoding, test-time compute scaling, sparse attention, KV cache quantization, and visual token pruning affect inference speed and accuracy. The lab also covers RL post-training and million-scale generative recommendation.
+In [Antares Lab](https://github.com/antares-ethan/antares-lab), I test how dynamic visual token pruning, self-speculative decoding, test-time compute scaling, sparse attention, and KV cache quantization affect inference speed and accuracy. The lab also covers RL post-training and million-scale generative recommendation.
 
-The `v0.5` snapshot includes **207 verified tests**, bilingual architecture blueprints for [SpecTTS (Layer-Skip Self-Spec × PRM)](https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/self-speculative-tts.md), [Native Sparse Attention](https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md), and [Generative Rec-Agent](https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md), zero-auxiliary-model Layer-Skip Self-Speculative Decoding (`1.93×` wall-clock decode speedup, `100%` greedy exact, analytical L1 `1.14e-07`), Neural PRM Weighted Majority (`45.3% → 85.8%`, `+12.6 pp` equal-latency gain), a 1M-SID CSR/Bitset Prefix-Trie (`25.69 MiB`, `49.6×` smaller than pointer Trie), and `rec_agent × Sink-KIVI` serving (`5.90×` decode speedup).
+The `v0.6` snapshot includes **245 verified tests**, bilingual architecture blueprints for [Dynamic Multi-Slice & Progressive VLM Pruning](https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/dynamic-progressive-vlm-pruning.md), [SpecTTS (Layer-Skip Self-Spec × PRM)](https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/self-speculative-tts.md), [Native Sparse Attention](https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md), and [Generative Rec-Agent](https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md), entropy-aware multi-image water-filling (`+35.9 pp` foreground recall, `1.48×–1.83×` wall-clock TTFT speedup, `6.16×–7.54×` 4-bit / `11.18×` 2-bit `Progressive × Sink-KIVI` KV compression), zero-auxiliary-model Layer-Skip Self-Speculative Decoding (`1.93×` wall-clock decode speedup, `100%` greedy exact, PRM `45.3% → 85.8%`), and a 1M-SID CSR/Bitset Prefix-Trie (`25.69 MiB`) with `rec_agent × Sink-KIVI` serving (`5.90×` decode speedup).
 
-<a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/self-speculative-tts.md"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/spec_tts_frontier.png" alt="Antares Lab v0.5 SpecTTS Co-Design Frontier: Self-Distillation, Wall-Clock Speedup Surface, Neural PRM Test-Time Scaling, and End-to-End Accuracy vs Latency" width="100%" /></a><br />
-<sub><strong>SpecTTS (v0.5: Layer-Skip Self-Spec × Neural PRM)</strong> — 1.93× real wall-clock decode speedup with 0 auxiliary model weights (100% bit-exact greedy, MC TV 0.0086, 2.45× layer-step savings after self-distillation), Neural PRM Weighted Majority scaling from 45.3% → 85.8% (+40.5 pp at 0.3 μs/traj), and +12.6 pp equal-latency gain.</sub>
+<a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/dynamic-progressive-vlm-pruning.md"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/dynamic_progressive_vlm_frontier.png" alt="Antares Lab v0.6 Dynamic Multi-Slice Budgeting & Cross-Layer Progressive VLM Pruning Frontier" width="100%" /></a><br />
+<sub><strong>Dynamic Multi-Slice &amp; Progressive VLM Pruning (v0.6)</strong> — 4D entropy-aware water-filling (+35.9 pp FG recall, 100% recall at 50%), Hybrid Dynamic + Pyramid prefill (1.48×–1.83× TTFT speedup, 90.3% FG recall vs. 1.7% FastV collapse), and multiplicative Progressive × Sink-KIVI KV compression (6.16×–7.54× at 4-bit, 0.9987 cos; 11.18× at 2-bit).</sub>
 
 <details>
-  <summary><strong>More v0.5 experiment figures and metrics (NSA × Sink-KIVI, 1M CSR Trie × ETEGRec, Rec-Agent GRPO, DivMerge)</strong></summary>
+  <summary><strong>More v0.6 experiment figures and metrics (SpecTTS, NSA × Sink-KIVI, 1M CSR Trie × ETEGRec, Rec-Agent GRPO, DivMerge)</strong></summary>
   <br />
   <table>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/sparse_attention_frontier.png" alt="Antares Lab Native Sparse Attention Scaling, NIAH Block-Boundary Retrieval and Joint NSA x Sink-KIVI Co-Design Frontier" width="100%" /></a><br />
-        <sub><strong>Native Sparse Attention (NSA) × Sink-KIVI</strong> — 3.92× batched decode speedup at S=4096, 94.4% NIAH recall (+38.9 pp on boundary straddles vs Block Top-K), and 18.21× effective decode KV bandwidth reduction (up to 31.36× at 2-bit).</sub>
+        <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/self-speculative-tts.md"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/spec_tts_frontier.png" alt="Antares Lab v0.5 SpecTTS Co-Design Frontier: Self-Distillation, Wall-Clock Speedup Surface, Neural PRM Test-Time Scaling, and End-to-End Accuracy vs Latency" width="100%" /></a><br />
+        <sub><strong>SpecTTS (v0.5: Layer-Skip Self-Spec × Neural PRM)</strong> — 1.93× real wall-clock decode speedup with 0 auxiliary weights (100% greedy exact, MC TV 0.0086, 2.45× layer-step savings), Neural PRM Weighted Majority scaling 45.3% → 85.8% (+40.5 pp at 0.3 μs/traj), and +12.6 pp equal-latency gain.</sub>
       </td>
       <td width="50%" valign="top">
-        <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/rec_agent_scale_codesign.png" alt="Antares Lab v0.4 Rec-Agent Scale Co-Design: 1M CSR/Bitset Trie, Long-History Sink-KIVI Serving, and ETEGRec Alignment" width="100%" /></a><br />
-        <sub><strong>Rec-Agent Scale Co-Design (v0.4)</strong> — 1M-SID CSR/Bitset Trie in 25.69 MiB (5.6 ms 50K OOS toggle), 5.90× decode speedup &amp; 3.08×–4.95× KV compression at S=2048 via Sink-KIVI, and ETEGRec alternating alignment (0.3497 NDCG@10, 100% compliance).</sub>
+        <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/native-sparse-attention.md"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/sparse_attention_frontier.png" alt="Antares Lab Native Sparse Attention Scaling, NIAH Block-Boundary Retrieval and Joint NSA x Sink-KIVI Co-Design Frontier" width="100%" /></a><br />
+        <sub><strong>Native Sparse Attention (NSA) × Sink-KIVI</strong> — 3.92× batched decode speedup at S=4096, 94.4% NIAH recall (+38.9 pp on boundary straddles vs Block Top-K), and 18.21× effective decode KV bandwidth reduction (up to 31.36× at 2-bit).</sub>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/rec_agent_ablation.png" alt="Antares Lab End-to-End Generative Recommendation Agent GRPO Curve and 5-System Ablation" width="100%" /></a><br />
-        <sub><strong>Generative Rec-Agent (RQ-VAE + Trie + GRPO)</strong> — +75% NDCG@10 over SFT+Trie (0.496), 100% hard constraint compliance, and 81% cold-start recall at 20.2 ms median latency.</sub>
+        <a href="https://github.com/antares-ethan/antares-lab/blob/main/docs/architecture/generative-rec-agent.md"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/rec_agent_scale_codesign.png" alt="Antares Lab v0.4 Rec-Agent Scale Co-Design: 1M CSR/Bitset Trie, Long-History Sink-KIVI Serving, and ETEGRec Alignment" width="100%" /></a><br />
+        <sub><strong>Rec-Agent Scale Co-Design (v0.4)</strong> — 1M-SID CSR/Bitset Trie in 25.69 MiB (5.6 ms 50K OOS toggle), 5.90× decode speedup &amp; 3.08×–4.95× KV compression at S=2048 via Sink-KIVI, and ETEGRec alternating alignment (0.3497 NDCG@10, 100% compliance).</sub>
       </td>
       <td width="50%" valign="top">
         <a href="https://github.com/antares-ethan/antares-lab"><img src="https://raw.githubusercontent.com/antares-ethan/antares-lab/main/docs/kv_quant_codesign.png" alt="Antares Lab Sink-KIVI Asymmetric KV Quantization and DivMerge Co-Design Frontier" width="100%" /></a><br />
@@ -156,7 +157,7 @@ The `v0.5` snapshot includes **207 verified tests**, bilingual architecture blue
       </td>
     </tr>
   </table>
-  <p><sub>All numbers above reflect the documented <code>v0.5</code> experimental snapshot on <code>antares-lab</code>. Newer development commits on <code>main</code> may extend beyond this snapshot.</sub></p>
+  <p><sub>All numbers above reflect the documented <code>v0.6</code> experimental snapshot on <code>antares-lab</code>. Newer development commits on <code>main</code> may extend beyond this snapshot.</sub></p>
 </details>
 
 ## More Local-First Tools
